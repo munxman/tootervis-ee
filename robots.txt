@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tootervis.valvekliinik.ee/sitemap.xml

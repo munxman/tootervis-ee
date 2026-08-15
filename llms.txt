@@ -1,0 +1,99 @@
+# Valvekliinik Tootervis.ee - Töötervishoiu teabeportaal
+
+> Tasuta töötervishoiu juhendid ja tööriistad Eesti tööandjatele
+
+## Artiklid
+
+- [Kõik artiklid](https://tootervis.valvekliinik.ee/artiklid/index.html): Kõik Valvekliinik Tootervis töötervishoiu artiklid ühes kohas — juhendid, seadusandlus, kulud, teenusepakkujad ja parimad praktikad.
+- [7 levinumat viga töötervishoiu korraldamisel](https://tootervis.valvekliinik.ee/artiklid/7-levinumat-viga.html): 7 viga, mis põhjustavad kõige sagedamini Tööinspektsiooni ettekirjutusi ja trahve — mida seadus nõuab ja kuidas parandada.
+- [Töötervishoiu korraldamine ehitussektoris](https://tootervis.valvekliinik.ee/artiklid/ehitussektor-tootervishoid.html): Ehitusettevõtte töötervishoid samm-haaval - kohustuslikud tervisekontrollid, riskianalüüs, isikukaitsevahendid, kõrgustes töötamine ja alltöövõtjad.
+- [Kas mul on vaja töötervishoiu lepingut?](https://tootervis.valvekliinik.ee/artiklid/kas-vaja-lepingut.html): Kiire otsustuspuu, mis ütleb 2 minutiga, kas Teie ettevõte vajab töötervishoiu lepingut (TTOS § 12 lg 1).
+- [Kaugtöö ja töötervishoiu kohustused](https://tootervis.valvekliinik.ee/artiklid/kaugtoo-tootervishoid.html): Kaugtöö ei vabasta tööandjat töötervishoiu kohustustest — riskianalüüs, ergonoomika, psühhosotsiaalsed riskid ja dokumenteerimine.
+- [Kuidas öelda üles töötervishoiu leping?](https://tootervis.valvekliinik.ee/artiklid/lepingu-ulesuitlemine.html): Samm-sammult juhend: etteteatamistähtaeg, kirjalik teade, terviseandmete üleandmine ja uue teenusepakkuja leidmine.
+- [Töötervishoiu riskianalüüs — mis see on ja kuidas seda teha](https://tootervis.valvekliinik.ee/artiklid/riskianaluus-juhend.html): Samm-sammuline juhend riskianalüüsi koostamiseks, dokumenteerimiseks ja uuendamiseks (TTOS § 13 lg 1).
+- [Töötervishoiu teenusepakkuja valimine](https://tootervis.valvekliinik.ee/artiklid/teenusepakkuja-valimine.html): 8 kriteeriumi, küsimused enne lepingu sõlmimist, punased lipud ning raamlepingu vs ühekordse teenuse erinevus.
+- [Töötervishoiu teenusepakkujate võrdlus Eestis 2026](https://tootervis.valvekliinik.ee/artiklid/teenusepakkujate-vordlus.html): Hinna, kättesaadavuse, digitaalsete lahenduste ja lepingutingimuste võrdlus — praktiline juhend tööandjatele.
+- [Kuidas valmistuda Tööinspektsiooni kontrollkäiguks](https://tootervis.valvekliinik.ee/artiklid/tooinspektor-kontroll.html): 10-sammuline kontrollnimekiri enne inspektsiooni — mida inspektorid vaatavad: riskianalüüs, TTH leping, tervisekontrollid.
+- [Tööõnnetus juhtus — mida see tähendab tööandjale ilma tervisekontrollita](https://tootervis.valvekliinik.ee/artiklid/tooonnetus-vastutus.html): Tsiviilnõuded, halduskaristus TTOS § 28 alusel ja võimalik kriminaalvastutus tööõnnetuse korral.
+- [Töötaja keeldub tervisekontrollist — mida tööandja peab tegema?](https://tootervis.valvekliinik.ee/artiklid/tootaja-keeldub-tervisekontrollist.html): Keeldumise dokumenteerimine ja distsiplinaarmeetmed — samm-sammuline juhend TTOS § 14 alusel.
+- [Töötervishoiu dokumentatsioon — mida Tööinspektsioon nõuab](https://tootervis.valvekliinik.ee/artiklid/tootervishoid-dokumentatsioon.html): Kohustuslike dokumentide täielik nimekiri, säilitustähtajad, vorminõuded ja mida inspektorid kontrollimisel vaatavad.
+- [Töötervishoiu teenuse hind 2025–2026](https://tootervis.valvekliinik.ee/artiklid/tootervishoid-hind.html): Kulukalkulaator, hinnaskaala ettevõtte suuruse järgi, peidetud kulud ja teenuse maksustamine — reaalsed numbrid.
+- [Mis juhtub, kui tööandja ei korralda töötervishoiu kontrolli?](https://tootervis.valvekliinik.ee/artiklid/tootervishoid-kontroll-puudub.html): Ettekirjutusest trahvini (kuni €32 000) — samm-sammuline lahendus rikkumise parandamiseks.
+- [Kas töötervishoiu kulud on tulumaksuvabad?](https://tootervis.valvekliinik.ee/artiklid/tootervishoid-maksud.html): MTA reeglid raamatupidajatele: mis on maksuvaba, mis on erisoodustus, kuidas raamatupidada.
+- [Töötervishoiu ROI: haiguspäevad vs tootlikkus](https://tootervis.valvekliinik.ee/artiklid/tootervishoid-roi.html): EU-OSHA andmed, ROI arvutus ja reaalsed numbrid Eesti tööandjatele 2025–2026.
+- [Töötervishoiu teenuse pakkuja vahetus](https://tootervis.valvekliinik.ee/artiklid/tth-pakkuja-vahetus.html): Seaduslikud nõuded (TTOS § 23), etteteatamistähtaeg, levinumad vead ja praktiline üleminekunimekiri tööandjatele.
+- [Töötervishoiu ja tööohutuse seadus 2026 — muudatused](https://tootervis.valvekliinik.ee/artiklid/ttos-2026-muudatused.html): TTOS 2026 muudatused ja tööandja kohustused viidatuna TTOS paragrahvidele — trahv kuni €32 000.
+- [Uus ettevõte ja töötervishoiu kohustused](https://tootervis.valvekliinik.ee/artiklid/uus-ettevote-tootervishoid.html): Riskianalüüs on kohustuslik kohe, tervisekontroll 4 kuu jooksul — samm-sammuline juhend uuele tööandjale.
+- [Töötervishoiu kohustused väikeettevõttele (1–9 töötajat)](https://tootervis.valvekliinik.ee/artiklid/vaikeettevote-kohustused.html): Ka ühe töötajaga ettevõttel on kõik töötervishoiu kohustused — minimaalsed nõuded ja kulud väikeettevõttele.
+- [Töötervishoiu korraldamine väikeettevõttes](https://tootervis.valvekliinik.ee/artiklid/vaikeettevote-tth-juhend.html): Samm-sammult juhend algajale: riskianalüüs, leping, tervisekontrollid, esmaabiandja ja dokumentatsioon (TTOS 2025–2026).
+
+- [Tööohutuse ja tööõnnetuste statistika Eestis](https://tootervis.valvekliinik.ee/artiklid/tooohutuse-statistika.html): Tööõnnetuste, töösurmade ja kutsehaiguste arvud ja suundumused (registreeritud töösurmad 14 -> 7), Tööinspektsiooni aastaraamatute põhjal.
+
+## Tööriistad
+
+- [Töötervishoiu tööriistad](https://tootervis.valvekliinik.ee/tooriistad.html): Kõik kuus tasuta tööriista ühel lehel - kontrollnimekiri, kalkulaator, enesekontroll, ajakava, dokumendid, tervisetoetus.
+
+- [Töötervishoiu kulukalkulaator](https://tootervis.valvekliinik.ee/kalkulaator.html): Arvutage töötervishoiu teenuse maksumus sekunditega — kulude jaotus kuus ja aastas ning trahviriski võrdlus.
+- [Töötervishoiu kontrollnimekiri](https://tootervis.valvekliinik.ee/kontrollnimekiri.html): Interaktiivne kontrollnimekiri ettevõtte suuruse järgi — märkige täidetud kohustused, progress salvestub automaatselt.
+- [Töötervishoiu enesekontrolli test](https://tootervis.valvekliinik.ee/enesekontroll.html): 10 küsimust, 2 minutit — testige, kas Teie ettevõte vastab töötervishoiu nõuetele, saate kohese tulemuse.
+- [Töötervishoiu ajakava](https://tootervis.valvekliinik.ee/ajakava.html): Sisestage ettevõtte asutamise kuupäev ja töötajate arv — saate isikliku tähtaegade ajakava koos kalendrisse laadimisega.
+- [Dokumendid ja vormid](https://tootervis.valvekliinik.ee/dokumendid.html): Tasuta allalaaditavad töötervishoiu dokumendid tööandjatele — riskianalüüsi vorm, teavitamise akt, kontrollnimekirjad.
+- [Riskianalüüsi vorm](https://tootervis.valvekliinik.ee/vormid/riskianaluus.html): Täidetav töökoha riskianalüüsi dokument vastavalt TTOS § 13 nõuetele.
+- [Töötaja teavitamise akt](https://tootervis.valvekliinik.ee/vormid/teavitamine.html): Dokument töötaja teavitamiseks töötervishoiu nõuetest ja riskidest.
+- [Tervisekontrolli suunamiskiri](https://tootervis.valvekliinik.ee/vormid/suunamiskiri.html): Ametlik suunamiskiri töötaja saatmiseks töötervishoiuarsti juurde.
+- [Tervisekontrolli korraldamise kontrollnimekiri](https://tootervis.valvekliinik.ee/vormid/tervisekontroll-checklist.html): Samm-sammuline kontrollnimekiri tervisekontrolli korraldamiseks tööandjale.
+- [Tööõnnetuse uurimise akt](https://tootervis.valvekliinik.ee/vormid/tooonnetus.html): Kohustuslik dokument tööõnnetuse uurimiseks ja registreerimiseks.
+- [Esmaabi korraldamise dokument](https://tootervis.valvekliinik.ee/vormid/esmaabi.html): Ettevõtte esmaabi korralduse dokumenteerimise vorm.
+- [Ohtlike kemikaalide register](https://tootervis.valvekliinik.ee/vormid/kemikaalid.html): Register töökohal kasutatavate ohtlike kemikaalide registreerimiseks.
+- [Töötervishoiu olukorra analüüsi küsimustik](https://tootervis.valvekliinik.ee/vormid/olukorra-analuus.html): Küsimustik ettevõtte töötervishoiu olukorra kaardistamiseks.
+- [Tööandja juhend töötajale](https://tootervis.valvekliinik.ee/vormid/tooandja-juhend.html): Juhend töötajale töötervishoiu nõuete ja kohustuste kohta.
+- [Töökeskkonna voliniku koosoleku protokoll](https://tootervis.valvekliinik.ee/vormid/volinik.html): Töökeskkonna voliniku koosoleku protokollivorm.
+
+## Linna lehed
+
+- [Töötervishoiu nõuded Tallinnas](https://tootervis.valvekliinik.ee/linnad/tallinn.html): Tallinna piirkonna töötervishoiu nõuded, lähimad teenuspakkujad ja Tööinspektsiooni piirkondlik statistika.
+- [Töötervishoiu nõuded Tartus](https://tootervis.valvekliinik.ee/linnad/tartu.html): Tartu piirkonna töötervishoiu nõuded, lähimad teenuspakkujad ja Tööinspektsiooni statistika Tartu maakonnas.
+- [Töötervishoiu nõuded Pärnus](https://tootervis.valvekliinik.ee/linnad/parnu.html): Pärnu piirkonna nõuded, hotellinduse ja teenindussektori erisused ning lähimad teenuspakkujad.
+- [Töötervishoiu nõuded Narvas](https://tootervis.valvekliinik.ee/linnad/narva.html): Narva ja Ida-Viru piirkonna nõuded, tootmissektori erisused ja venekeelne juhend töötervishoiu kohta.
+- [Töötervishoiu nõuded Jõhvis](https://tootervis.valvekliinik.ee/linnad/johvi.html): Jõhvi ja Ida-Viru piirkonna nõuded kaevanduses, tootmises ja energeetikas — kohalikud teenuspakkujad.
+
+## Sektori lehed
+
+- [Töötervishoiu nõuded ehituses](https://tootervis.valvekliinik.ee/artiklid/ehitussektor-tootervishoid.html): Kohustuslikud tervisekontrollid, riskianalüüs ja Tööinspektsiooni nõuded ehitusettevõtetele.
+- [Töötervishoiu nõuded IT-sektoris](https://tootervis.valvekliinik.ee/sektorid/it.html): Kuvariga töö eeskirjad, ergonoomika, vaimne tervis ja kohustuslikud tervisekontrollid IT-ettevõtetele.
+- [Töötervishoiu nõuded tootmisettevõttes](https://tootervis.valvekliinik.ee/artiklid/toostussektor-tootervishoid.html): Masinaohutus, kemikaalid, müra, vibratsioon ja kohustuslikud tervisekontrollid tootmises 2026.
+- [Töötervishoiu nõuded transpordis](https://tootervis.valvekliinik.ee/artiklid/transpordisektor-tootervishoid.html): Bussijuhi ja veoautojuhi tervisekontroll, töösõiduki juhiloa nõuded ja ületunnitöö piirangud.
+- [Töötervishoiu nõuded kaubanduses](https://tootervis.valvekliinik.ee/sektorid/kaubandus.html): Kassapidajate tervisekontroll, raskuste tõstmine, tööaeg ja kohustuslikud dokumendid kauplustes.
+- [Töötervishoiu nõuded tervishoius](https://tootervis.valvekliinik.ee/artiklid/tervishoiusektor-tootervishoid.html): Nakkushaiguste ennetamine, kiirguskaitse, psühhosotsiaalsed riskid ja kohustuslikud tervisekontrollid meditsiinitöötajatele.
+- [Töötervishoiu nõuded sotsiaalhoolekandes](https://tootervis.valvekliinik.ee/sektorid/sotsiaalhoolekanne.html): Bioloogilised ja psühhosotsiaalsed riskid, ergonoomika, vägivallaoht ja kohustuslikud tervisekontrollid hoolekandeasutustes.
+- [Töötervishoiu nõuded haridussektoris](https://tootervis.valvekliinik.ee/artiklid/haridussektor-tootervishoid.html): Õpetajate psühhosotsiaalne tervis, häälekaitse, nakkusriskid ja tööandja kohustused koolides ning lasteaedades.
+- [Töötervishoiu nõuded hotellinduses ja toitlustuses](https://tootervis.valvekliinik.ee/artiklid/horeca-sektor-tootervishoid.html): Toidukäitlejate tervisekontroll, öötöö, klienditeeninduse stress ja nõuetekohased dokumendid.
+- [Töötervishoiu nõuded laonduses](https://tootervis.valvekliinik.ee/artiklid/laondussektor-tootervishoid.html): Tõstuki juhtimine, raskuste tõstmine, müra, vibratsioon ja kohustuslikud tervisekontrollid laonduses.
+- [Töötervishoiu nõuded puhastusteenuste sektoris](https://tootervis.valvekliinik.ee/sektorid/puhastusteenused.html): Kemikaalikäitlus, lihas-skeleti riskid, öötöö ja kohustuslikud dokumendid koristusteenuste ettevõtetele.
+- [Töötervishoiu nõuded toiduainetööstuses](https://tootervis.valvekliinik.ee/sektorid/toiduaineteostus.html): Kohustuslikud tervisekontrollid, hügieenipassid, keemiline ja bioloogiline ohutus toiduainetootmises.
+- [Töötervishoiu nõuded energeetikas](https://tootervis.valvekliinik.ee/sektorid/energeetika.html): Elektrioht, kõrgustes töö, kiirgus ja kohustuslikud tervisekontrollid energeetika- ja elektriseadmete sektoris.
+- [Töötervishoiu nõuded finantsteenustes](https://tootervis.valvekliinik.ee/sektorid/finantsteenused.html): Kuvaritöö, psühhosotsiaalne tervis ja kohustuslikud dokumendid pankades, kindlustusseltsides ja finantsfirmades.
+- [Töötervishoiu nõuded põllumajanduses](https://tootervis.valvekliinik.ee/sektorid/pollumajandus.html): Pestitsiidid, masinaohutus, hooajatöötajad ja kohustuslikud tervisekontrollid põllumajandustöös.
+- [Töötervishoiu nõuded avalikus halduses](https://tootervis.valvekliinik.ee/sektorid/avalik-haldus.html): Büroötöö, avaliku teenistuse erireeglid ja kohustuslikud dokumendid riigiasutustele ja kohalikele omavalitsustele.
+
+## Muud lehed
+
+- [Avaleht](https://tootervis.valvekliinik.ee/index.html): Tasuta, praktiline töötervishoiu juhis Eesti tööandjatele — kontrollnimekirjad, kalkulaatorid, KKK.
+- [Korduma kippuvad küsimused](https://tootervis.valvekliinik.ee/korduma.html): Üle 30 selge vastuse töötervishoiu kohta — tervisekontroll, riskianalüüs, tööõnnetused, lepingud ja trahvid.
+- [Uus ettevõte — töötervishoiu kohustused](https://tootervis.valvekliinik.ee/uus-ettevote.html): Mida peab tegema esimese 30 päeva jooksul, millal sõlmida leping ja kuidas vältida trahve.
+- [Meist](https://tootervis.valvekliinik.ee/meist.html): Valvekliinik Tootervis on tasuta töötervishoiu portaal Eesti tööandjatele — kes me oleme ja kuidas saame aidata.
+- [Küsige pakkumist](https://tootervis.valvekliinik.ee/pakkumine.html): Küsige töötervishoiu teenuse pakkumist — täitke vorm ja võtame ühendust esimesel võimalusel.
+- [Privaatsuspoliitika](https://tootervis.valvekliinik.ee/privaatsus.html): Valvekliinik Tootervis privaatsuspoliitika — isikuandmete kogumine ja töötlemine vastavalt GDPR-ile.
+
+## English (EN)
+
+- [Occupational health in Estonia - guide for employers](https://tootervis.valvekliinik.ee/en/): English portal for employers operating in Estonia. Free checklists, calculators and guides for meeting Occupational Health and Safety Act (TTOS) requirements; every answer cites the law.
+- [Cost calculator](https://tootervis.valvekliinik.ee/en/kalkulaator.html): Estimate the cost of the occupational health service by headcount and compare it with the potential fine.
+- [Schedule of deadlines](https://tootervis.valvekliinik.ee/en/ajakava.html): Enter your founding date and headcount to get a personal timeline of statutory occupational-health deadlines, with calendar export.
+- [Compliance self-check](https://tootervis.valvekliinik.ee/en/enesekontroll.html): Ten questions, an instant result on whether your company meets Estonian occupational-health requirements.
+- [Checklist](https://tootervis.valvekliinik.ee/en/kontrollnimekiri.html): The core occupational-health duties in one interactive list.
+- [A new company and its occupational-health duties](https://tootervis.valvekliinik.ee/en/artiklid/uus-ettevote-tootervishoid.html): Step-by-step guide for a new employer in Estonia from day one.
+- [A risk-analysis guide for employers](https://tootervis.valvekliinik.ee/en/artiklid/riskianaluus-juhend.html): How to carry out an occupational-health risk analysis under TTOS.
+- [Occupational-health documentation](https://tootervis.valvekliinik.ee/en/artiklid/tootervishoid-dokumentatsioon.html): The full list of documents the Labour Inspectorate checks.
+- [FAQ](https://tootervis.valvekliinik.ee/en/korduma.html): Clear answers on health checks, risk analysis, contracts and fines.
+- [Request a quote](https://tootervis.valvekliinik.ee/en/pakkumine.html): Ask for an occupational-health service quote.

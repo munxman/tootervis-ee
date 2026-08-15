@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+<html lang="et">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Küsi töötervishoiu teenuse pakkumist | Valvekliinik</title>
+<meta name="description" content="Saage oma ettevõttele personaalne töötervishoiu pakkumine. Vastame ühe tööpäeva jooksul.">
+<meta name="robots" content="index, follow">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+
+<!-- Valvekliinik GA4 (G-5NW9JSMQVE), consent-gated -->
+<script>
+/* GA4 deferred — new property pending for tootervis.valvekliinik.ee */
+</script>
+
+<link rel="canonical" href="https://tootervis.valvekliinik.ee/pakkumine/" />
+<link rel="alternate" hreflang="et" href="https://tootervis.valvekliinik.ee/pakkumine/" />
+<link rel="alternate" hreflang="en" href="https://tootervis.valvekliinik.ee/pakkumine/" />
+<link rel="alternate" hreflang="x-default" href="https://tootervis.valvekliinik.ee/pakkumine/" />
+
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://tootervis.valvekliinik.ee/pakkumine/" />
+<meta property="og:title" content="Küsi töötervishoiu pakkumist" />
+<meta property="og:description" content="Saage oma ettevõttele personaalne töötervishoiu pakkumine." />
+<meta property="og:image" content="https://tootervis.valvekliinik.ee/og-pakkumine.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:locale" content="et_EE" />
+<meta property="og:site_name" content="Valvekliinik Tootervis" />
+
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Küsi töötervishoiu pakkumist" />
+<meta name="twitter:description" content="Saage oma ettevõttele personaalne töötervishoiu pakkumine." />
+<meta name="twitter:image" content="https://tootervis.valvekliinik.ee/og-pakkumine.png" />
+
+<!-- Schema.org - Service. Valvekliinik (Sentifoli-Lindström) is the brand/owner; Valvekliinik is the named provider. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "serviceType": "Töötervishoiu teenus",
+  "name": "Töötervishoiu teenuse pakkumine Eesti tööandjatele",
+  "description": "Personaalne töötervishoiu teenuse pakkumine. Teenust osutavad töötervishoiuarstid, dokumentatsioon vastab TTOS nõuetele.",
+  "url": "https://tootervis.valvekliinik.ee/pakkumine.html",
+  "areaServed": { "@type": "Country", "name": "Estonia" },
+  "brand": {
+    "@type": "Organization",
+    "name": "TT24",
+    "url": "https://tt24.ee",
+    "parentOrganization": { "@type": "Organization", "name": "Valvekliinik OÜ" }
+  },
+  "provider": {
+    "@type": "MedicalOrganization",
+    "name": "Valvekliinik",
+    "url": "https://valvekliinik.ee",
+    "identifier": "Terviseameti tegevusluba L07011",
+    "telephone": "+37259110909",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Sepapaja 12/1, Ülemiste Tervisemaja 2",
+      "addressLocality": "Tallinn",
+      "postalCode": "11415",
+      "addressCountry": "EE"
+    }
+  },
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Töötervishoiu teenused",
+    "itemListElement": [
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Töötervishoiu leping", "description": "Seadusekohane töötervishoiu teenuse osutamine koos dokumentatsiooniga" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Tervisekontroll töötajatele", "description": "Töötervishoiuarsti läbi viidud perioodiline tervisekontroll" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Riskianalüüs", "description": "Tööohutuse riskianalüüs vastavalt TTOS nõuetele" } }
+    ]
+  }
+}
+</script>
+<!-- Schema.org - BreadcrumbList -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Avaleht", "item": "https://tootervis.valvekliinik.ee/" },
+    { "@type": "ListItem", "position": 2, "name": "Küsi pakkumist", "item": "https://tootervis.valvekliinik.ee/pakkumine.html" }
+  ]
+}
+</script>
+
+<style>
+:root {
+  --serif: 'Source Serif 4', 'Charter', 'Sitka Text', Cambria, Georgia, serif;
+  --sans:  'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+  --mono:  'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+  --ink:#0A0A0A; --ink-soft:#2A2A2A; --mute:#6B6B6B; --mute-2: #767676;
+  --rule:#E0E0E0; --paper:#FFFFFF; --paper-2:#FAFAF8; --accent:#0066CC;
+}
+* { box-sizing:border-box; }
+html, body { margin:0; padding:0; background:var(--paper); color:var(--ink); -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale; font-family:var(--sans); font-size:17px; line-height:1.6; }
+.skip-link { position:absolute; left:-10000px; top:0; background:var(--ink); color:var(--paper); padding:8px 14px; text-decoration:none; font-size:14px; }
+.skip-link:focus { left:16px; top:16px; z-index:100; }
+
+.topbar { border-bottom:1px solid var(--rule); background:var(--paper); position:sticky; top:0; z-index:50; }
+.topbar-inner { max-width:1200px; margin:0 auto; padding:22px 32px; display:flex; align-items:baseline; justify-content:space-between; gap:32px; }
+.brand { text-decoration:none; color:var(--ink); display:flex; align-items:baseline; gap:12px; }
+.brand-mark { font-family:var(--serif); font-size:24px; font-weight:600; letter-spacing:-0.01em; }
+.brand-tag { font-family:var(--mono); font-size:11px; letter-spacing:0.12em; text-transform:uppercase; color:var(--mute); }
+.nav { display:flex; gap:32px; align-items:baseline; font-size:15px; }
+.nav a { color:var(--ink-soft); text-decoration:none; font-weight:500; }
+.nav a:hover, .nav a.active { color:var(--accent); }
+.nav-cta { font-family:var(--mono); font-size:12px; letter-spacing:0.06em; text-transform:uppercase; color:var(--accent) !important; border-bottom:1px solid var(--accent); padding-bottom:2px; }
+
+.intro { max-width:760px; margin:0 auto 0 max(0px, calc((100% - 1100px) / 2)); padding:52px 32px 28px; position:relative; overflow:hidden; background-image: radial-gradient(ellipse 90% 62% at 50% 0%, rgba(0,102,204,.045), transparent 62%); }
+.intro::before { content:""; position:absolute; inset:0; z-index:0; pointer-events:none; background-image: linear-gradient(rgba(10,10,10,.04) 1px,transparent 1px), linear-gradient(90deg,rgba(10,10,10,.04) 1px,transparent 1px); background-size:28px 28px; -webkit-mask-image: radial-gradient(ellipse 70% 80% at 42% 32%,#000 30%,transparent 76%); mask-image: radial-gradient(ellipse 70% 80% at 42% 32%,#000 30%,transparent 76%); }
+.intro > * { position:relative; z-index:1; }
+.dateline { font-family:var(--mono); font-size:11px; letter-spacing:0.16em; text-transform:uppercase; color:var(--mute); margin:0 0 24px; }
+.dateline span { color:var(--accent); }
+.headline { font-family:var(--serif); font-size:clamp(24px, 2.5vw, 31px); line-height:1.1; letter-spacing:-0.02em; font-weight:500; color:var(--ink); margin:0 0 24px; }
+.standfirst { font-family:var(--serif); font-size:clamp(19px,2vw,23px); line-height:1.45; color:var(--ink-soft); font-weight:400; margin:0; max-width:620px; }
+
+/* Trust rows */
+.trust-rows { display:grid; grid-template-columns:1fr 1fr; gap:0; margin-top:40px; border-top:1px solid var(--rule); }
+.trust-row { padding:22px 0; border-bottom:1px solid var(--rule); padding-right:24px; }
+.trust-row:nth-child(odd) { border-right:1px solid var(--rule); }
+.trust-row:nth-child(even) { padding-left:24px; }
+.trust-row .num { font-family:var(--mono); font-size:10px; letter-spacing:0.14em; text-transform:uppercase; color:var(--mute); display:block; margin-bottom:8px; }
+.trust-row strong { display:block; font-family:var(--serif); font-size:18px; font-weight:500; color:var(--ink); margin-bottom:4px; }
+.trust-row span.t { font-size:14px; color:var(--ink-soft); line-height:1.5; }
+@media (max-width:600px){ .trust-rows{ grid-template-columns:1fr; } .trust-row:nth-child(odd){ border-right:0; padding-right:0; } .trust-row:nth-child(even){ padding-left:0; } }
+
+.section { border-top:1px solid var(--rule); }
+.form-wrap { max-width:760px; margin:0 auto 0 max(0px, calc((100% - 1100px) / 2)); padding:36px 32px 80px; }
+.form-eyebrow { font-family:var(--mono); font-size:11px; letter-spacing:0.16em; text-transform:uppercase; color:var(--mute); margin:0 0 18px; }
+.form-h { font-family:var(--serif); font-size:clamp(26px,3vw,34px); line-height:1.18; letter-spacing:-0.015em; font-weight:500; color:var(--ink); margin:0 0 36px; }
+
+.fg { border-top:1px solid var(--rule); padding:22px 0; display:grid; grid-template-columns:200px 1fr; gap:28px; align-items:start; }
+.fg-label { font-family:var(--mono); font-size:11px; letter-spacing:0.1em; text-transform:uppercase; color:var(--mute); padding-top:12px; }
+.fg-label .req { color:var(--accent); }
+.form-section-label { border-top:1px solid var(--rule); padding-top:28px; margin:0 0 4px; font-family:var(--mono); font-size:11px; letter-spacing:0.14em; text-transform:uppercase; color:var(--ink-soft); }
+.form-section-label .light { text-transform:none; letter-spacing:0; color:var(--mute); font-size:11px; }
+.form-input { width:100%; border:0; border-bottom:1px solid var(--rule); padding:12px 0; font-family:var(--sans); font-size:17px; background:transparent; color:var(--ink); outline:none; transition:border-color 0.15s; }
+select.form-input { cursor:pointer; }
+.form-input:focus { border-bottom-color:var(--accent); }
+.form-input.invalid { border-bottom:2px solid var(--accent); }
+.form-input.valid { border-bottom-color:var(--rule); }
+textarea.form-input { resize:vertical; line-height:1.55; }
+.fg-hint { font-size:13px; color:var(--mute); margin:8px 0 0; }
+.field-error { color:var(--accent); font-size:13px; margin:6px 0 0; display:none; }
+.field-error.show { display:block; }
+.field-error::before { content:''; display:inline-block; width:14px; border-top:2px solid var(--accent); vertical-align:middle; margin-right:6px; }
+
+.consent { border-top:1px solid var(--rule); border-bottom:1px solid var(--rule); padding:24px 0; margin-top:8px; display:flex; gap:14px; align-items:flex-start; font-size:14px; color:var(--ink-soft); line-height:1.55; }
+.consent.consent-error { border-left:3px solid var(--accent); padding-left:16px; }
+.consent input { margin-top:4px; flex-shrink:0; accent-color:var(--accent); width:18px; height:18px; }
+.consent a { color:var(--accent); text-decoration:none; border-bottom:1px solid var(--rule); }
+
+.form-disclosure { font-size:13px; color:var(--mute); line-height:1.7; margin:20px 0 0; }
+.form-disclosure a { color:var(--accent); text-decoration:none; border-bottom:1px solid var(--rule); }
+
+.submit-btn { background:var(--ink); color:var(--paper); border:0; width:100%; padding:18px 32px; font-family:var(--mono); font-size:13px; letter-spacing:0.12em; text-transform:uppercase; cursor:pointer; transition:background 0.15s; margin-top:28px; }
+.submit-btn:hover:not(:disabled) { background:var(--accent); }
+.submit-btn:disabled { opacity:0.5; cursor:wait; }
+.submit-note { margin-top:12px; font-family:var(--mono); font-size:11px; letter-spacing:0.06em; color:var(--mute); text-align:center; }
+
+/* Success card */
+.success-card { display:none; border:1px solid var(--rule); padding:56px 36px; text-align:left; }
+.success-card .eyebrow { font-family:var(--mono); font-size:11px; letter-spacing:0.16em; text-transform:uppercase; color:var(--accent); margin:0 0 18px; }
+.success-card h2 { font-family:var(--serif); font-size:32px; font-weight:500; letter-spacing:-0.015em; color:var(--ink); margin:0 0 18px; }
+.success-card p { font-size:17px; line-height:1.6; color:var(--ink-soft); margin:0 0 16px; }
+.success-card a { color:var(--accent); text-decoration:none; border-bottom:1px solid var(--rule); }
+
+/* Why us */
+.why-grid { margin-top:0; }
+.why-row { padding:14px 0; border-top:1px solid var(--rule); display:grid; grid-template-columns:210px 1fr; gap:24px; align-items:baseline; }
+.why-row:last-child { border-bottom:1px solid var(--rule); }
+.why-row h3 { font-family:var(--serif); font-size:17px; font-weight:500; color:var(--ink); margin:0; }
+.why-row .num { font-family:var(--mono); font-size:10px; letter-spacing:0.12em; text-transform:uppercase; color:var(--mute); display:inline; margin:0 8px 0 0; font-weight:400; }
+.why-row p { font-size:15px; line-height:1.6; color:var(--ink-soft); margin:0; }
+@media (max-width:600px){ .why-row{ grid-template-columns:1fr; gap:10px; } }
+
+.provider-note { border-top:1px solid var(--rule); padding:28px 0 0; margin-top:36px; font-size:14px; line-height:1.65; color:var(--mute); }
+.provider-note a { color:var(--accent); text-decoration:none; border-bottom:1px solid var(--rule); }
+
+/* Footer */
+.foot { border-top:1px solid var(--rule); background:var(--paper); }
+.foot-inner { max-width:1200px; margin:0 auto; padding:56px 32px 40px; display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:56px; }
+.foot-brand { font-family:var(--serif); font-size:22px; font-weight:600; color:var(--ink); text-decoration:none; margin:0 0 12px; display:block; }
+.foot-desc { font-size:14px; line-height:1.6; color:var(--mute); margin:0; max-width:320px; }
+.foot-col h4 { font-family:var(--mono); font-size:10px; letter-spacing:0.16em; text-transform:uppercase; color:var(--mute); margin:0 0 16px; font-weight:600; }
+.foot-col a { display:block; font-size:14px; color:var(--ink-soft); text-decoration:none; padding:4px 0; }
+.foot-col a:hover { color:var(--accent); }
+.foot-bottom { max-width:1200px; margin:0 auto; padding:24px 32px; border-top:1px solid var(--rule); display:flex; justify-content:space-between; align-items:center; font-family:var(--mono); font-size:11px; letter-spacing:0.08em; text-transform:uppercase; color:var(--mute); }
+.foot-bottom a { color:var(--mute); text-decoration:none; }
+.foot-bottom a:hover { color:var(--accent); }
+
+@media (max-width:768px) {
+  .topbar-inner { padding:18px 22px; flex-wrap:wrap; }
+  .nav { gap:16px; font-size:14px; }
+  .intro { padding:40px 22px 24px; }
+  .form-wrap { padding:28px 22px 64px; }
+  .fg { grid-template-columns:1fr; gap:8px; padding:18px 0; }
+  .fg-label { padding-top:0; }
+  .foot-inner { grid-template-columns:1fr; gap:36px; padding:48px 22px 32px; }
+  .foot-bottom { padding:20px 22px; flex-direction:column; gap:10px; align-items:flex-start; }
+}
+
+/* Mobile nav (hamburger) */
+.nav-toggle { display:none; background:none; border:0; cursor:pointer; padding:10px; margin:-10px -10px -10px 0; }
+.nav-toggle span { display:block; width:22px; height:2px; background:var(--ink); margin:5px 0; transition:transform .2s, opacity .2s; }
+.topbar.nav-open .nav-toggle span:nth-child(1){ transform:translateY(7px) rotate(45deg); }
+.topbar.nav-open .nav-toggle span:nth-child(2){ opacity:0; }
+.topbar.nav-open .nav-toggle span:nth-child(3){ transform:translateY(-7px) rotate(-45deg); }
+@media (max-width:760px){
+  .topbar-inner { flex-wrap:nowrap; align-items:center; }
+  .nav-toggle { display:block; }
+  .nav { display:none; position:absolute; top:100%; left:0; right:0; background:var(--paper); border-bottom:1px solid var(--rule); flex-direction:column; gap:0; padding:6px 0 10px; align-items:stretch; box-shadow:0 10px 24px rgba(0,0,0,0.06); }
+  .topbar.nav-open .nav { display:flex; }
+  .nav a { padding:13px 22px; font-size:16px; }
+  .nav-cta { border-bottom:0 !important; width:max-content; }
+}
+
+/* unify: subtle accent character (matches the rest of the site) */
+.topbar { border-top: 3px solid var(--accent); }
+.section-h::before, .section-title::before { content:""; display:block; width:38px; height:3px; background:var(--accent); border-radius:2px; margin:0 0 18px; }
+.headline::after { content:""; display:block; width:56px; height:3px; background:var(--accent); border-radius:2px; margin:22px 0 0; }
+.section-eyebrow { color:var(--accent); }
+
+/* Stacked brand lockup: Valvekliinik over tagline */
+.brand { align-items: center; gap: 10px; }
+.brand-icon { width: 48px !important; height: 48px !important; }
+.brand-text { display: inline-flex; flex-direction: column; gap: 2px; align-items: flex-start; line-height: 1; }
+.brand-mark { font-size: 23px; line-height: 1; }
+.brand-tag { font-size: 11px; letter-spacing: 0.12em; line-height: 1.3; border-top: 1px solid var(--rule); padding-top: 3px; }
+</style>
+<link rel="icon" href="/favicon.ico?v=3" sizes="any">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg?v=3">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<style>@media(max-width:760px){.lang-switch{border-left:0!important;margin-left:0!important}}</style>
+</head>
+<body>
+
+<a href="#main-content" class="skip-link">Hüppa põhisisule</a>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a href="index.html" class="brand">
+      <img class="brand-icon" src="/icon-72.png" alt="Valvekliinik" width="36" height="36" style="width:36px;height:36px;flex:none;align-self:center;" />
+      <span class="brand-text"><span class="brand-mark">Valvekliinik</span><span class="brand-tag">Tootervis</span></span>
+    </a>
+    <button class="nav-toggle" aria-label="Menüü" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="nav" aria-label="Peamenüü">
+      <a href="tooriistad.html">Tööriistad</a>
+      <a href="artiklid/index.html">Artiklid</a>
+      <a href="muudatused.html">Muudatused</a>
+      <a href="korduma.html">KKK</a>
+      <a href="meist.html">Meist</a>
+      <a href="/otsing.html">Otsi</a>
+      <span class="lang-switch" style="font-family:var(--mono);font-size:12px;letter-spacing:0.06em;display:inline-flex;gap:7px;align-items:baseline;margin-left:18px;padding-left:18px;border-left:1px solid var(--rule);"><span aria-current="true" style="color:var(--accent);font-weight:600;">ET</span><a href="en/pakkumine.html" hreflang="en" style="color:var(--mute);text-decoration:none;">EN</a></span>
+      <a href="pakkumine.html" class="nav-cta" aria-current="page">Küsi pakkumist</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main-content">
+
+<section class="intro">
+  <p class="dateline">Valvekliinik › Küsi pakkumist</p>
+  <h1 id="hero-heading" class="headline">Küsige oma ettevõttele töötervishoiu pakkumist.</h1>
+  <p class="standfirst">Täitke palun allolev vorm. Töötervishoiu spetsialist vastab Teile ühe tööpäeva jooksul.</p>
+  <p style="font-size:0.9rem; color:var(--mute); margin-top:10px;">Orienteeruv hinnatase: kuni 10 töötajaga kontoriettevõttele ligikaudu 75 - 120 € kuus. Täpsema arvutuse saate <a href="kalkulaator.html">kulukalkulaatorist</a>.</p>
+</section>
+
+<!-- Form -->
+<section class="section">
+  <div class="form-wrap">
+
+    <!-- Success message (shown after submit / ?sent=true) -->
+    <div id="success-card" class="success-card" role="alert" aria-live="polite">
+      <p class="eyebrow">Saadetud</p>
+      <h2>Täname päringu eest.</h2>
+      <p>Oleme Teie päringu kätte saanud. Töötervishoiu spetsialist vastab Teile ühe tööpäeva jooksul.</p>
+      <p>Küsimuste korral: <a href="mailto:tootervishoid@valvekliinik.ee">tootervishoid@valvekliinik.ee</a> · <a href="tel:+37259110909">+372 5 911 0909</a></p>
+      <p><a href="index.html">Tagasi avalehele</a></p>
+    </div>
+
+    <!-- Form -->
+    <div id="form-card">
+      <p class="form-eyebrow">Päringuvorm</p>
+
+      <form id="pakkumine-form" method="POST" novalidate aria-label="Töötervishoiu pakkumise päring">
+        <input type="hidden" name="_subject" value="Uus TTH pakkumise päring, Valvekliinik portaal" />
+        <input type="hidden" name="_captcha" value="false" />
+        <input type="hidden" name="_template" value="table" />
+        <input type="hidden" name="source" id="lead_source" value="pakkumine" />
+        <input type="hidden" name="score" id="lead_score" value="" />
+
+        <div class="fg">
+          <div class="fg-label">Kontaktisiku nimi <span class="req">· kohustuslik</span></div>
+          <div>
+            <input type="text" id="nimi" name="nimi" class="form-input" placeholder="Eesnimi Perenimi" required autocomplete="name" aria-required="true">
+            <p class="field-error" id="nimi-err" role="alert"></p>
+          </div>
+        </div>
+
+        <div class="fg">
+          <div class="fg-label">Tööalane e-post <span class="req">· kohustuslik</span></div>
+          <div>
+            <input type="email" id="epost" name="email" class="form-input" placeholder="teie@ettevote.ee" required autocomplete="email" aria-required="true">
+            <p class="field-error" id="epost-err" role="alert"></p>
+          </div>
+        </div>
+
+        <div class="fg">
+          <div class="fg-label">Telefon</div>
+          <div>
+            <input type="tel" id="telefon" name="telefon" class="form-input" placeholder="+372 5xxx xxxx (valikuline)" autocomplete="tel">
+            <p class="field-error" id="telefon-err" role="alert"></p>
+          </div>
+        </div>
+
+        <div class="fg">
+          <div class="fg-label">Ettevõtte nimi <span class="req">· kohustuslik</span></div>
+          <div>
+            <input type="text" id="ettevote" name="ettevote_nimi" class="form-input" placeholder="OÜ / AS Näidis" required autocomplete="organization" aria-required="true">
+            <p class="field-error" id="ettevote-err" role="alert"></p>
+          </div>
+        </div>
+
+        <p class="form-section-label">Täiendav info <span class="light">(valikuline, aitab täpsemat pakkumist koostada)</span></p>
+
+        <div class="fg">
+          <div class="fg-label">Töötajate arv</div>
+          <div>
+            <select id="tootajate_arv" name="tootajate_arv" class="form-input">
+              <option value="" selected>Valige vahemik</option>
+              <option value="1-10">1 - 10 töötajat</option>
+              <option value="11-25">11 - 25 töötajat</option>
+              <option value="26-50">26 - 50 töötajat</option>
+              <option value="51-100">51 - 100 töötajat</option>
+              <option value="101-250">101 - 250 töötajat</option>
+              <option value="251+">251 või enam</option>
+            </select>
+            <p class="fg-hint">Töötajate arv määrab tervisekontrolli mahu ja paketi hinna.</p>
+          </div>
+        </div>
+
+        <div class="fg">
+          <div class="fg-label">Tegevusvaldkond</div>
+          <div>
+            <select id="tegevusvaldkond" name="tegevusvaldkond" class="form-input">
+              <option value="" selected>Valige valdkond</option>
+              <option value="Kontor / IT">Kontor / IT</option>
+              <option value="Ehitus">Ehitus</option>
+              <option value="Tervishoid / Sotsiaalhoolekanne">Tervishoid / Sotsiaalhoolekanne</option>
+              <option value="Tootmine">Tootmine</option>
+              <option value="Kaubandus / Jaemüük">Kaubandus / Jaemüük</option>
+              <option value="Transport / Logistika">Transport / Logistika</option>
+              <option value="Haridus">Haridus</option>
+              <option value="Toitlustus / Hotellindus">Toitlustus / Hotellindus</option>
+              <option value="Laondus">Laondus</option>
+              <option value="Energeetika / Tööstus">Energeetika / Tööstus</option>
+              <option value="Puhastusteenused">Puhastusteenused</option>
+              <option value="Muu">Muu</option>
+            </select>
+            <p class="fg-hint">Eri valdkondadel on erinevad töötervishoiu nõuded ja riskid.</p>
+          </div>
+        </div>
+
+        <div class="fg">
+          <div class="fg-label">Lisainfo</div>
+          <div>
+            <textarea id="lisainfo" name="lisainfo" class="form-input" rows="3" placeholder="Näiteks: soovite pakkumist kiiresti, Teil on spetsiifilised ohuklassid, jooksev leping lõpeb."></textarea>
+          </div>
+        </div>
+
+        <label class="consent">
+          <input type="checkbox" id="gdpr" name="gdpr_consent" value="yes" required aria-required="true">
+          <span>Nõustun oma isikuandmete (nimi, e-post, telefon, ettevõtte nimi) töötlemisega pakkumise koostamise eesmärgil vastavalt <a href="privaatsus.html" target="_blank" rel="noopener">privaatsuspoliitikale</a>. Turunduseks kasutame andmeid ainult Teie eraldi nõusolekul.</span>
+        </label>
+        <p class="field-error" id="gdpr-err" role="alert"></p>
+
+        <p class="form-disclosure">Päringutele vastab Valvekliinik koostööpartner <a href="https://valvekliinik.ee" target="_blank" rel="noopener">Valvekliinik</a>, tegevusloaga töötervishoiuteenuse osutaja (Terviseameti tegevusluba L07011).<br>Valvekliinik ei saa Valvekliinikult vahendustasu ega muud tasu.<br>Vastus tuleb ühe tööpäeva jooksul.</p>
+
+        <div style="display:flex; gap:14px; align-items:center; margin:20px 0 0; padding-top:16px; border-top:1px solid var(--rule);">
+          <img src="images/ingmar-lindstrom.jpg" alt="Dr Ingmar Lindström" width="44" height="55" loading="lazy" style="width:44px; height:55px; object-fit:cover; flex:none; border:1px solid var(--rule);">
+          <p style="font-size:13px; color:var(--mute); line-height:1.6; margin:0;">Dr Ingmar Lindström, arst - Valvekliinik asutaja. <a href="meist.html" style="color:var(--accent); text-decoration:none; border-bottom:1px solid var(--rule);">Meist</a></p>
+        </div>
+
+        <button type="submit" class="submit-btn">Saadan pakkumise päringu</button>
+        <p class="submit-note">Kohustuslikud väljad on tähistatud.</p>
+      </form>
+    </div>
+
+  </div>
+</section>
+
+<!-- Why us -->
+<section class="section">
+  <div class="form-wrap" style="padding-top:64px; padding-bottom:48px;">
+
+    <div class="why-grid">
+      <div class="why-row">
+        <h3><span class="num">01</span>Kiire vastus</h3>
+        <p>Vastame ühe tööpäeva jooksul ja koostame personaalse pakkumise.</p>
+      </div>
+      <div class="why-row">
+        <h3><span class="num">02</span>Täisdokumentatsioon</h3>
+        <p>Kõik TTOS-nõutud aktid ja tervisekontrolli kaardid.</p>
+      </div>
+      <div class="why-row">
+        <h3><span class="num">03</span>Nõuetele vastav</h3>
+        <p>Tööinspektsiooni nõuetele vastav dokumentatsioon.</p>
+      </div>
+      <div class="why-row">
+        <h3><span class="num">04</span>Üks kontakt</h3>
+        <p>Teile määratud koordinaator algusest lõpuni.</p>
+      </div>
+    </div>
+
+    <p class="provider-note">Teenust osutab Valvekliinik koostööpartner <a href="https://valvekliinik.ee" target="_blank" rel="noopener">Valvekliinik</a>, tegevusloaga töötervishoiuteenuse osutaja. Valvekliinik portaali omab Valvekliinik OÜ.</p>
+  </div>
+</section>
+
+</main>
+
+<!-- Footer -->
+<footer class="foot" role="contentinfo">
+  <div class="foot-inner">
+    <div>
+      <a href="index.html" class="foot-brand">Valvekliinik</a>
+      <p class="foot-desc">Eesti töötervishoiu portaal. Tasuta tööriistad, juhised ja kalkulaatorid TTOS-nõuete täitmiseks.</p>
+    </div>
+    <div class="foot-col">
+      <h4>Tööriistad</h4>
+      <a href="kontrollnimekiri.html">Kontrollnimekiri</a>
+      <a href="kalkulaator.html">Kalkulaator</a>
+      <a href="enesekontroll.html">Enesekontroll</a>
+      <a href="tervisetoetus.html">Tervisetoetus</a>
+      <a href="dokumendid.html">Dokumendid</a>
+    </div>
+    <div class="foot-col">
+      <h4>Sisu</h4>
+      <a href="artiklid/index.html">Artiklid</a>
+      <a href="korduma.html">KKK</a>
+      <a href="ajakava.html">Ajakava</a>
+      <a href="meist.html">Meist</a>
+    </div>
+    <div class="foot-col">
+      <h4>Kontakt</h4>
+      <a href="mailto:tootervishoid@valvekliinik.ee">tootervishoid@valvekliinik.ee</a>
+      <a href="tel:+37259110909">+372 5 911 0909</a>
+      <a href="avatud-uks.html">Küsige meilt</a>
+      <a href="privaatsus.html">Privaatsus</a>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <span style="text-transform:none">Valvekliinik OÜ · Sepapaja 12/1, 11415 Tallinn · tootervishoid@valvekliinik.ee · +372 52 99939 · © 2026</span>
+    <a href="privaatsus.html">Privaatsus</a>
+  </div>
+</footer>
+
+<!-- Show success on ?sent=true -->
+<script>
+(function() {
+  var params = new URLSearchParams(window.location.search);
+  if (params.get('sent') === 'true') {
+    var formCard = document.getElementById('form-card');
+    var successCard = document.getElementById('success-card');
+    if (formCard) formCard.style.display = 'none';
+    if (successCard) { successCard.style.display = 'block'; successCard.scrollIntoView({ behavior: 'smooth', block: 'center' }); }
+  }
+})();
+</script>
+
+<!-- Client-side form validation + AJAX submit -->
+<script>
+(function(){
+  var form = document.getElementById('pakkumine-form');
+  if (!form) return;
+
+  function showErr(id, msg) {
+    var el = document.getElementById(id);
+    var inp = document.getElementById(id.replace('-err',''));
+    if (el) { el.textContent = msg; el.classList.add('show'); }
+    if (inp) { inp.classList.add('invalid'); inp.classList.remove('valid'); }
+  }
+  function clearErr(id) {
+    var el = document.getElementById(id);
+    var inp = document.getElementById(id.replace('-err',''));
+    if (el) { el.textContent = ''; el.classList.remove('show'); }
+    if (inp) { inp.classList.remove('invalid'); inp.classList.add('valid'); }
+  }
+
+  function validateField(inp) {
+    var v = inp.value.trim();
+    var errId = inp.id + '-err';
+    if (inp.id === 'epost') {
+      if (!v) { showErr(errId, 'Palun sisestage e-posti aadress'); return false; }
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)) { showErr(errId, 'Korrektne e-post: nimi@ettevote.ee'); return false; }
+    } else if (inp.id === 'telefon') {
+      if (v && v.replace(/[\s\-\+\(\)]/g,'').length < 7) { showErr(errId, 'Liiga lühike telefoninumber'); return false; }
+    } else if (inp.required && !v) {
+      showErr(errId, 'See väli on kohustuslik');
+      return false;
+    }
+    clearErr(errId);
+    return true;
+  }
+
+  ['nimi','epost','telefon','ettevote'].forEach(function(id){
+    var el = document.getElementById(id);
+    if (el) {
+      el.addEventListener('blur', function(){ validateField(el); });
+      el.addEventListener('input', function(){ if (el.classList.contains('invalid')) validateField(el); });
+    }
+  });
+
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var ok = true;
+    ['nimi','epost','telefon','ettevote'].forEach(function(id){
+      var el = document.getElementById(id);
+      if (el && !validateField(el)) ok = false;
+    });
+    var gdpr = document.getElementById('gdpr');
+    var consentRow = document.querySelector('.consent');
+    if (gdpr && !gdpr.checked) {
+      var errEl = document.getElementById('gdpr-err');
+      if (errEl) { errEl.textContent = 'Palun nõustuge andmetöötlusega enne saatmist'; errEl.classList.add('show'); }
+      if (consentRow) consentRow.classList.add('consent-error');
+      ok = false;
+    } else {
+      var errEl2 = document.getElementById('gdpr-err');
+      if (errEl2) errEl2.classList.remove('show');
+      if (consentRow) consentRow.classList.remove('consent-error');
+    }
+    if (!ok) {
+      var firstInvalid = form.querySelector('.invalid, .field-error.show');
+      if (firstInvalid) firstInvalid.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      return false;
+    }
+
+    var btn = form.querySelector('button[type="submit"]');
+    var originalBtnText = btn ? btn.textContent : '';
+    if (btn) { btn.disabled = true; btn.textContent = 'Saadan...'; }
+
+    fetch('https://api.web3forms.com/submit', {
+      method: 'POST',
+      body: (function() { var d = new FormData(form); d.append('access_key', 'eff4879e-ddfb-4d95-b5c8-422f94ea5497'); return d; })(),
+      headers: { 'Accept': 'application/json' }
+    })
+    .then(function(r){ return r.json(); })
+    .then(function(d){
+      if (d.success === 'true' || d.success === true) {
+        var formCard = document.getElementById('form-card');
+        var successCard = document.getElementById('success-card');
+        if (formCard) formCard.style.display = 'none';
+        if (successCard) { successCard.style.display = 'block'; successCard.scrollIntoView({ behavior: 'smooth', block: 'center' }); }
+        if (window.dataLayer) {
+          if (window.gtag) gtag('event', 'lead_form_success', { form_type: 'tth_quote_request', source_page: window.location.pathname, value: 0, currency: 'EUR' });
+        }
+      } else {
+        if (btn) { btn.disabled = false; btn.textContent = originalBtnText; }
+        alert('Saatmine ebaõnnestus. Palun proovige uuesti või helistage meile: +372 5 911 0909.');
+      }
+    })
+    .catch(function(err){
+      if (btn) { btn.disabled = false; btn.textContent = originalBtnText; }
+      alert('Võrgu viga. Palun proovige uuesti või helistage meile: +372 5 911 0909.');
+    });
+
+    return false;
+  });
+})();
+</script>
+
+<!-- Cookie banner -->
+<div id="tt24-cookie-banner" style="display:none;position:fixed;bottom:0;left:0;right:0;background:#0A0A0A;color:#D4D4D4;padding:14px 20px;z-index:9999;font-family:var(--sans);font-size:14px;line-height:1.5;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;border-top:1px solid #2A2A2A;">
+  <p style="margin:0;flex:1 1 260px;">See veebileht kasutab küpsiseid veebiliikluse analüüsimiseks. <a href="privaatsus.html" style="color:#5B9FE0;text-decoration:underline;">Privaatsuspoliitika</a></p>
+  <div style="display:flex;gap:10px;flex-shrink:0;">
+    <button id="tt24-consent-decline" style="background:transparent;border:1px solid #4A4A4A;color:#D4D4D4;padding:7px 16px;cursor:pointer;font-size:13px;font-family:var(--sans);">Keeldun</button>
+    <button id="tt24-consent-accept" style="background:#0066CC;border:none;color:#fff;padding:7px 18px;cursor:pointer;font-size:13px;font-weight:600;font-family:var(--sans);">N&#245;ustun</button>
+  </div>
+</div>
+<script>
+(function() {
+  var consent = localStorage.getItem('vk_cookie_consent');
+  if (!consent) {
+    var banner = document.getElementById('tt24-cookie-banner');
+    if (banner) banner.style.display = 'flex';
+    document.getElementById('tt24-consent-accept').addEventListener('click', function() {
+      localStorage.setItem('vk_cookie_consent', 'accepted');
+      banner.style.display = 'none';
+      if (typeof tt24LoadGA4 === 'function') tt24LoadGA4();
+    });
+    document.getElementById('tt24-consent-decline').addEventListener('click', function() {
+      localStorage.setItem('vk_cookie_consent', 'declined');
+      banner.style.display = 'none';
+    });
+  }
+})();
+</script>
+
+<script>(function(){var t=document.querySelector(".nav-toggle"),b=document.querySelector(".topbar");if(t&&b){t.addEventListener("click",function(){var o=b.classList.toggle("nav-open");t.setAttribute("aria-expanded",o?"true":"false");});}})();</script>
+<script>
+/* active-nav: underline the current page's menu item */
+(function(){
+  var cur=location.pathname;if(cur.charAt(cur.length-1)==="/")cur+="index.html";
+  var art=/\/artiklid\//.test(cur);
+  document.querySelectorAll(".nav a").forEach(function(a){
+    if(a.classList.contains("nav-cta"))return;
+    var ap=a.pathname||"";if(ap.charAt(ap.length-1)==="/")ap+="index.html";
+    if(ap===cur||(art&&/\/artiklid\/index\.html$/.test(ap))){
+      a.setAttribute("aria-current","page");
+      a.style.textDecoration="underline";a.style.textDecorationColor="var(--accent,#0066CC)";
+      a.style.textDecorationThickness="2px";a.style.textUnderlineOffset="6px";
+    }
+  });
+})();
+</script>
+
+<!-- Attribution + prefill: ?src=<tool>&score=<n>&tootajad=<arv>&sektor=<võti>, fallback localStorage tt24_lead_ctx -->
+<script>
+(function(){
+  function selectEmpRange(emp) {
+    var empSel = document.getElementById('tootajate_arv');
+    if (!empSel || isNaN(emp) || emp <= 0) return;
+    for (var i = 0; i < empSel.options.length; i++) {
+      var v = empSel.options[i].value;
+      if (!v) continue;
+      var range = v.match(/^(\d+)\D+(\d+)$/);
+      var plus = v.match(/^(\d+)\+$/);
+      if ((range && emp >= parseInt(range[1], 10) && emp <= parseInt(range[2], 10)) ||
+          (plus && emp >= parseInt(plus[1], 10))) {
+        empSel.selectedIndex = i;
+        break;
+      }
+    }
+  }
+
+  var sectorMap = {
+    kontor: 'Kontor / IT',
+    kaubandus: 'Kaubandus / Jaemüük',
+    tootmine: 'Tootmine',
+    ehitus: 'Ehitus',
+    transport: 'Transport / Logistika',
+    tervishoid: 'Tervishoid / Sotsiaalhoolekanne',
+    toidu: 'Toitlustus / Hotellindus',
+    muu: 'Muu'
+  };
+
+  function selectSector(sektor) {
+    var secSel = document.getElementById('tegevusvaldkond');
+    if (!secSel || !sektor || !Object.prototype.hasOwnProperty.call(sectorMap, sektor)) return;
+    for (var j = 0; j < secSel.options.length; j++) {
+      if (secSel.options[j].value === sectorMap[sektor]) {
+        secSel.selectedIndex = j;
+        break;
+      }
+    }
+  }
+
+  function prefill() {
+    try {
+      var params = new URLSearchParams(window.location.search);
+
+      // Attribution: which tool sent the visitor here (goes into the web3forms payload)
+      var src = (params.get('src') || '').replace(/[^a-z0-9_-]/gi, '').slice(0, 40);
+      var srcField = document.getElementById('lead_source');
+      if (srcField && src) srcField.value = src;
+
+      var score = (params.get('score') || '').replace(/[^0-9/]/g, '').slice(0, 5);
+      var scoreField = document.getElementById('lead_score');
+      if (scoreField && score) scoreField.value = score;
+
+      // Saved context from the tools (enesekontroll, kalkulaator)
+      var ctx = {};
+      try { ctx = JSON.parse(localStorage.getItem('tt24_lead_ctx') || '{}'); } catch (e2) { ctx = {}; }
+
+      // URL params win; localStorage context fills the gaps
+      var emp = parseInt(params.get('tootajad'), 10);
+      if (isNaN(emp) && ctx.empCount) emp = parseInt(ctx.empCount, 10);
+      selectEmpRange(emp);
+
+      var sektor = params.get('sektor') || ctx.sectorKey || '';
+      selectSector(sektor);
+
+      var companyInput = document.getElementById('ettevote');
+      if (companyInput && !companyInput.value && ctx.company) {
+        companyInput.value = String(ctx.company).slice(0, 80);
+      }
+
+      if (scoreField && !scoreField.value && (ctx.score || ctx.score === 0)) {
+        scoreField.value = String(ctx.score).slice(0, 5);
+      }
+    } catch (e) { /* prefill on parim pingutus, vorm töötab ka ilma */ }
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', prefill);
+  } else {
+    prefill();
+  }
+})();
+</script>
+</body>
+</html>

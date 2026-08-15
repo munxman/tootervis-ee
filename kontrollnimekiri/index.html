@@ -1,0 +1,1164 @@
+<!DOCTYPE html>
+<html lang="et">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Töötervishoiu kontrollnimekiri tööandjatele - Valvekliinik</title>
+  <meta name="description" content="Interaktiivne töötervishoiu kontrollnimekiri ettevõtte suuruse järgi. Märkige täidetud kohustused – progress salvestub automaatselt. Viited seadusele.">
+  <meta name="robots" content="index, follow">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="editorial.css?v=6">
+<!-- GA4: new property pending for tootervis.valvekliinik.ee -->
+
+  <!-- Canonical + hreflang -->
+  <link rel="canonical" href="https://tootervis.valvekliinik.ee/kontrollnimekiri/" />
+
+  <!-- BreadcrumbList Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Avaleht",
+        "item": "https://tootervis.valvekliinik.ee/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Kontrollnimekiri",
+        "item": "https://tootervis.valvekliinik.ee/kontrollnimekiri.html"
+      }
+    ]
+  }
+  </script>
+  <link rel="alternate" hreflang="et" href="https://tootervis.valvekliinik.ee/kontrollnimekiri/" />
+<link rel="alternate" hreflang="en" href="https://tootervis.valvekliinik.ee/kontrollnimekiri/" />
+  <link rel="alternate" hreflang="x-default" href="https://tootervis.valvekliinik.ee/kontrollnimekiri/" />
+
+  <!-- jsPDF for compliance report download -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://tootervis.valvekliinik.ee/kontrollnimekiri/" />
+  <meta property="og:title" content="Töötervishoiu kontrollnimekiri tööandjatele - TT24" />
+  <meta property="og:description" content="Interaktiivne töötervishoiu kontrollnimekiri ettevõtte suuruse järgi. Märkige täidetud kohustused - progress salvestub automaatselt. Kõik kohustused ühes kohas." />
+  <meta property="og:image" content="https://tootervis.valvekliinik.ee/og-image.png" />
+  <meta property="og:locale" content="et_EE" />
+  <meta property="og:site_name" content="Valvekliinik Tootervis" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Töötervishoiu kontrollnimekiri tööandjatele - TT24" />
+  <meta name="twitter:description" content="Interaktiivne kontrollnimekiri: kõik töötervishoiu kohustused ühes kohas, ettevõtte suuruse järgi. Tasuta." />
+
+  <!-- Schema.org – HowTo (checklist as guided steps) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    "name": "Töötervishoiu kohustuste täitmine Eestis",
+    "description": "Samm-sammuline juhend kõigi töötervishoiu kohustuste täitmiseks Eesti tööandjale, sõltumata ettevõtte suurusest.",
+    "url": "https://tootervis.valvekliinik.ee/kontrollnimekiri.html",
+    "totalTime": "P30D",
+    "step": [
+      {
+        "@type": "HowToStep",
+        "position": 1,
+        "name": "Tee riskianalüüs",
+        "text": "Vaadake üle kõik töökohad ja tööülesanded. Tuvastage tervise- ja ohutusriskid. Dokumenteerige kirjalikult. Kohustuslik TTOS § 13 alusel.",
+        "url": "https://tootervis.valvekliinik.ee/kontrollnimekiri.html#riskianaluus"
+      },
+      {
+        "@type": "HowToStep",
+        "position": 2,
+        "name": "Korraldage töötervishoiuteenused",
+        "text": "Iga tööandja peab korraldama töötervishoiuteenuste osutamise (TTOS § 13 lg 1 p 6²). Praktikas tähendab see kokkulepet töötervishoiuteenuse osutajaga - kas lepingu, raamlepingu või ühekordse teenuse tellimise vormis.",
+        "url": "https://tootervis.valvekliinik.ee/kontrollnimekiri.html#ttteenuse-korraldamine"
+      },
+      {
+        "@type": "HowToStep",
+        "position": 3,
+        "name": "Korraldage tervisekontrollid",
+        "text": "Saatke tervistkahjustavate teguritega kokku puutuvad töötajad tervisekontrolli. Kasutage kalkulaatorit täpse ajakava saamiseks.",
+        "url": "https://tootervis.valvekliinik.ee/kalkulaator.html"
+      },
+      {
+        "@type": "HowToStep",
+        "position": 4,
+        "name": "Teavita töötajaid",
+        "text": "Kõik töötajad peavad olema teavitatud riskidest. Hoidke allkirjastatud teavitamise aktid.",
+        "url": "https://tootervis.valvekliinik.ee/kontrollnimekiri.html#teavitamine"
+      },
+      {
+        "@type": "HowToStep",
+        "position": 5,
+        "name": "Koosta esmaabivalmidus",
+        "text": "Töökohal peab olema korralik esmaabikomplekt ja vähemalt üks koolitatud esmaabiandjat.",
+        "url": "https://tootervis.valvekliinik.ee/kontrollnimekiri.html#esmaabi"
+      },
+      {
+        "@type": "HowToStep",
+        "position": 6,
+        "name": "Pea tööõnnetuste registrit",
+        "text": "Registreerige kõik tööõnnetused ja ohtlikud olukorrad. Tõsisest tööõnnetusest teavitage Tööinspektsiooni 24 tunni jooksul.",
+        "url": "https://tootervis.valvekliinik.ee/kontrollnimekiri.html#tooonnetus"
+      }
+    ]
+  }
+  </script>
+
+  <!-- Schema.org – HowTo (how to complete the compliance checklist) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    "name": "Kuidas täita töötervishoiu vastavuse kontrollnimekirja",
+    "description": "Samm-sammuline juhend töötervishoiu nõuete täitmise kontrollimiseks",
+    "url": "https://tootervis.valvekliinik.ee/kontrollnimekiri.html",
+    "totalTime": "PT15M",
+    "step": [
+      {
+        "@type": "HowToStep",
+        "position": 1,
+        "name": "Valige oma ettevõtte suuruse vahekaart",
+        "text": "Klõpsake vahekaardil, mis vastab teie ettevõtte töötajate arvule: 1–9 töötajat, 10–49 töötajat või 50+ töötajat. Igale ettevõtte suurusele kehtivad erinevad kohustused.",
+        "url": "https://tootervis.valvekliinik.ee/kontrollnimekiri.html"
+      },
+      {
+        "@type": "HowToStep",
+        "position": 2,
+        "name": "Kontrollige riskianalüüsi kohustused",
+        "text": "Lugege läbi riskianalüüsi ploki punktid. Veenduge, et töökoha riskianalüüs on teostatud ja dokumenteeritud ning uuendatud pärast olulisi muutusi. Märkige täidetud punktid.",
+        "url": "https://tootervis.valvekliinik.ee/kontrollnimekiri.html"
+      },
+      {
+        "@type": "HowToStep",
+        "position": 3,
+        "name": "Kinnitage töötervishoiuteenuste korraldamine ja töötajate teavitamine",
+        "text": "Kontrollige, kas töötervishoiuteenused on korraldatud ning kas töötajad on allkirjastanud tervise- ja ohutusriskidest teavitamise aktid.",
+        "url": "https://tootervis.valvekliinik.ee/kontrollnimekiri.html"
+      },
+      {
+        "@type": "HowToStep",
+        "position": 4,
+        "name": "Hinnake esmaabi ja tööõnnetuste nõuded",
+        "text": "Veenduge, et töökohal on esmaabivahendid ja koolitatud esmaabiandjat. Kontrollige, kas tööõnnetuste register on olemas ja kas tõsistest tööõnnetustest teatatakse Tööinspektsioonile 24 tunni jooksul.",
+        "url": "https://tootervis.valvekliinik.ee/kontrollnimekiri.html"
+      },
+      {
+        "@type": "HowToStep",
+        "position": 5,
+        "name": "Märkige kõik täidetud kohustused",
+        "text": "Klõpsake iga täidetud punkti kõrval olevale märkeruudule. Progress salvestub automaatselt teie brauserisse. Jälgige edenemisriba, et näha, kui suur osa kohustusi on täidetud.",
+        "url": "https://tootervis.valvekliinik.ee/kontrollnimekiri.html"
+      },
+      {
+        "@type": "HowToStep",
+        "position": 6,
+        "name": "Laadige enesekontrolli kokkuvõte alla",
+        "text": "Pärast kontrollnimekirja läbimist klõpsake nupul 'Laadi aruanne alla', et saada PDF-vormingus ülevaade täidetud ja puuduvate kohustustega.",
+        "url": "https://tootervis.valvekliinik.ee/kontrollnimekiri.html"
+      }
+    ]
+  }
+  </script>
+
+  <!-- Schema.org – Organization -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "TT24",
+    "url": "https://tt24.ee",
+    "@id": "https://tootervis.valvekliinik.ee/#organization"
+  }
+  </script>
+
+<link rel="icon" href="/favicon.ico?v=3" sizes="any">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg?v=3">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<style>@media(max-width:760px){.lang-switch{border-left:0!important;margin-left:0!important}}</style>
+</head>
+<body>
+<!-- Google Tag Manager (noscript) - blocked pending consent -->
+
+<a href="#main-content" class="skip-link">Hüppa põhisisule</a>
+
+<!-- ═══════════════════════════════
+     NAVIGATION
+═══════════════════════════════ -->
+<header class="topbar">
+  <div class="topbar-inner">
+    <a href="index.html" class="brand">
+      <img class="brand-icon" src="/icon-72.png" alt="Valvekliinik" width="36" height="36" style="width:36px;height:36px;flex:none;align-self:center;" />
+      <span class="brand-text"><span class="brand-mark">Valvekliinik</span><span class="brand-tag">Tootervis</span></span>
+    </a>
+    <button class="nav-toggle" aria-label="Menüü" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="nav" aria-label="Peamenüü">
+      <a href="tooriistad.html">Tööriistad</a>
+      <a href="artiklid/index.html">Artiklid</a>
+      <a href="muudatused.html">Muudatused</a>
+      <a href="korduma.html">KKK</a>
+      <a href="meist.html">Meist</a>
+      <a href="/otsing.html">Otsi</a>
+      <span class="lang-switch" style="font-family:var(--mono);font-size:12px;letter-spacing:0.06em;display:inline-flex;gap:7px;align-items:baseline;margin-left:18px;padding-left:18px;border-left:1px solid var(--rule);"><span aria-current="true" style="color:var(--accent);font-weight:600;">ET</span><a href="en/kontrollnimekiri.html" hreflang="en" style="color:var(--mute);text-decoration:none;">EN</a></span>
+      <a href="pakkumine.html" class="nav-cta">Küsi pakkumist</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main-content">
+
+  <!-- ═══════════════════════════════
+       PAGE HERO
+  ═══════════════════════════════ -->
+  <section class="hero hero--compact" aria-labelledby="page-hero-heading" style="padding: 1.5rem 0;">
+    <div class="hero-inner">
+      <p class="section-eyebrow" style="color:var(--mute)">Valvekliinik › Kontrollnimekiri</p>
+      <h1 id="page-hero-heading" style="font-size: 1.5rem; margin: 0;">Kontrollnimekiri</h1>
+      <div class="disclaimer" style="margin: 0.75rem 0 0;">Alloleva abil saate üldise ülevaate töötervishoiuga seotud põhikohustustest. See ei asenda õigusnõustamist ega töötervishoiuspetsialisti hinnangut.<br>Täpse vastavuse tagamiseks pöörduge vastava spetsialisti poole.</div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════
+       CHECKLIST CONTENT
+  ═══════════════════════════════ -->
+  <section class="section">
+    <div class="container">
+
+      <div class="alert alert-info">
+        <strong>Kuidas kasutada:</strong> Valige vahekaardilt oma ettevõtte suurus. Lugege läbi iga punkt ja märkige tehtuks need kohustused, mis on juba täidetud.<br>Progress salvestub Teie brauserisse automaatselt.
+      </div>
+
+      <!-- TABS -->
+      <div class="tab-bar" role="tablist">
+        <button class="tab-btn active" data-tab="small" role="tab" aria-selected="true">1–9 töötajat</button>
+        <button class="tab-btn" data-tab="medium" role="tab" aria-selected="false">10–49 töötajat</button>
+        <button class="tab-btn" data-tab="large" role="tab" aria-selected="false">50+ töötajat</button>
+      </div>
+
+      <!-- ══════════════════════════════════════
+           TAB: 1–9 TÖÖTAJAT
+      ══════════════════════════════════════ -->
+      <div class="tab-panel active" id="tab-small" role="tabpanel">
+        <div class="progress-bar"><div class="progress-bar-fill" id="progress-small" style="width:0%"></div></div>
+        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin-bottom:20px;">
+          <p class="progress-label" id="label-small" style="margin:0;">0 / 8 täidetud</p>
+          <button class="btn btn-primary btn-sm" onclick="downloadCompliancePDF('small')" aria-label="Laadi enesekontrolli kokkuvõte alla PDF-ina">
+            Laadi aruanne alla
+          </button>
+        </div>
+
+        <!-- RISKIANALÜÜS -->
+        <div class="card checklist-section">
+          <div class="checklist-section-title">Riskianalüüs</div>
+
+          <div class="checklist-item" id="ci-s1">
+            <div class="check-row">
+              <input type="checkbox" id="s1" data-group="small">
+              <label class="check-label" for="s1">Töökoha riskianalüüs on teostatud ja dokumenteeritud</label>
+            </div>
+            <div class="check-details">
+              <p><strong>Mida see tähendab:</strong> Riskianalüüs on süstemaatiline hindamine, kus vaadatakse üle kõik töökohad ja tööülesanded ning tuvastatakse, mis võib töötajate tervist kahjustada - füüsilised, keemilised, bioloogilised ja psühhosotsiaalsed ohud.</p>
+              <p><strong>Kellelt abi küsida:</strong> Riskianalüüsi võib teha tööandja ise (väikeettevõttes) või tellida töötervishoiuteenuse osutajalt.</p>
+              <div class="check-consequence">Riskianalüüsi puudumine on üks Tööinspektsiooni enim leitud rikkumisi. Töötervishoiu ja tööohutuse nõuete rikkumise eest on juriidilisele isikule maksimaalne rahatrahv kuni 32 000 eurot (TTOS § 27-1 - § 27-5 lõige 2), füüsilisele isikule (tööandja või tema esindaja) kuni 300 trahviühikut.</div>
+              <div class="check-law">Õiguslik alus: <a href="https://www.riigiteataja.ee/akt/TTOS" target="_blank" rel="noopener">TTOS § 13 lõige 1</a></div>
+            </div>
+          </div>
+
+          <div class="checklist-item" id="ci-s2">
+            <div class="check-row">
+              <input type="checkbox" id="s2" data-group="small">
+              <label class="check-label" for="s2">Riskianalüüs on üle vaadatud pärast iga olulist muutust (uus töötaja, uus seade, uus töövõte)</label>
+            </div>
+            <div class="check-details">
+              <p><strong>Mida see tähendab:</strong> Riskianalüüs ei ole ühekordne dokument - see tuleb uuendada iga kord, kui töötingimused muutuvad. Ka uue töötaja töölevõtmine võib nõuda ülevaatust.</p>
+              <div class="check-consequence">Aegunud riskianalüüs loetakse samaväärseks selle puudumisega.</div>
+              <div class="check-law"><a href="https://www.riigiteataja.ee/akt/TTOS" target="_blank" rel="noopener">TTOS § 13 lõige 1 punkt 2</a> (aastane ülevaatus)</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- TTTEENUS -->
+        <div class="card checklist-section">
+          <div class="checklist-section-title">Töötervishoiuteenuste korraldamine</div>
+
+          <div class="checklist-item" id="ci-s3">
+            <div class="check-row">
+              <input type="checkbox" id="s3" data-group="small">
+              <label class="check-label" for="s3">Töötervishoiuteenused on korraldatud</label>
+            </div>
+            <div class="check-details">
+              <p><strong>Mida see tähendab:</strong> Iga tööandja peab olema korraldanud töötervishoiuteenuste osutamise (TTOS § 13 lg 1 p 6²). Praktikas tähendab see kokkulepet töötervishoiuteenuse osutajaga - kas lepingu, raamlepingu või ühekordse teenuse tellimise vormis.</p>
+              <div class="check-consequence">Töötervishoiuteenuste korraldamata jätmine - juriidilisele isikule rahatrahv kuni 32 000 eurot (TTOS § 27-1 - § 27-5 lõige 2), füüsilisele isikule kuni 300 trahviühikut.</div>
+              <div class="check-law"><a href="https://www.riigiteataja.ee/akt/TTOS" target="_blank" rel="noopener">TTOS § 13 lõige 1 punkt 6² ja § 27-1 - § 27-5</a></div>
+            </div>
+          </div>
+
+          <div class="checklist-item" id="ci-s4">
+            <div class="check-row">
+              <input type="checkbox" id="s4" data-group="small">
+              <label class="check-label" for="s4">Töötajad on teavitatud tervise- ja ohutusriskidest ning nende maandamise meetmetest</label>
+            </div>
+            <div class="check-details">
+              <p><strong>Mida see tähendab:</strong> Kõik töötajad peavad teadma, millised ohud nende töökohal esinevad ja kuidas end kaitsta. Teavitamine tuleb dokumenteerida - töötaja allkiri kinnitab, et ta on teabe kätte saanud.</p>
+              <div class="check-consequence">Töötajate teavitamise kohustuse rikkumine - juriidilisele isikule rahatrahv kuni 32 000 eurot, füüsilisele isikule kuni 300 trahviühikut (TTOS § 27-1 - § 27-5 lõige 2).</div>
+              <div class="check-law"><a href="https://www.riigiteataja.ee/akt/TTOS" target="_blank" rel="noopener">TTOS § 13<sup>3</sup> lõige 1</a></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ESMAABI -->
+        <div class="card checklist-section">
+          <div class="checklist-section-title">Esmaabi ja ohutus</div>
+
+          <div class="checklist-item" id="ci-s5">
+            <div class="check-row">
+              <input type="checkbox" id="s5" data-group="small">
+              <label class="check-label" for="s5">Töökohal on esmaabivahendid ja vähemalt üks koolitatud esmaabiandjat</label>
+            </div>
+            <div class="check-details">
+              <p><strong>Mida see tähendab:</strong> Iga töökohal peab olema korralik esmaabikomplekt. Vähemalt üks töötaja peab olema läbinud esmaabi kursuse. Esmaabivahendid peavad olema kergesti ligipääsetavad ja kõigile teada.</p>
+              <div class="check-consequence">Puudulikud esmaabivahendid - ettekirjutus, korduvalt rikkunule trahv.</div>
+              <div class="check-law"><a href="https://www.riigiteataja.ee/akt/TTOS" target="_blank" rel="noopener">TTOS § 13<sup>2</sup></a></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- TÖÖÕNNETUS -->
+        <div class="card checklist-section">
+          <div class="checklist-section-title">Tööõnnetuste registreerimine</div>
+
+          <div class="checklist-item" id="ci-s6">
+            <div class="check-row">
+              <input type="checkbox" id="s6" data-group="small">
+              <label class="check-label" for="s6">Tööõnnetuste ja ohtlike olukordade register on olemas</label>
+            </div>
+            <div class="check-details">
+              <p><strong>Mida see tähendab:</strong> Tööandja peab pidama kirjalikku registrit kõigist tööõnnetustest (isegi väiksematest) ja ohtlikest olukordadest. Register aitab ennetada kordumist.</p>
+              <div class="check-consequence">Registri puudumine - ettekirjutus ja trahv.</div>
+              <div class="check-law"><a href="https://www.riigiteataja.ee/akt/TTOS" target="_blank" rel="noopener">TTOS § 24 lõige 1</a></div>
+            </div>
+          </div>
+
+          <div class="checklist-item" id="ci-s7">
+            <div class="check-row">
+              <input type="checkbox" id="s7" data-group="small">
+              <label class="check-label" for="s7">Tõsisest tööõnnetusest on teatatud Tööinspektsioonile 24 tunni jooksul</label>
+            </div>
+            <div class="check-details">
+              <p><strong>Mida see tähendab:</strong> Tõsise tööõnnetuse (kui töötaja vajab haiglaravi või sai kehavigastuse) korral peab tööandja teatama Tööinspektsioonile <strong>24 tunni jooksul</strong>. Hilinemine on ise rikkumine.</p>
+              <div class="check-consequence">Teavitamata jätmine on väärtegu, mille eest võib Tööinspektsioon määrata rahatrahvi (TTOS § 27-1 - § 27-5).</div>
+              <div class="check-law"><a href="https://www.riigiteataja.ee/akt/TTOS" target="_blank" rel="noopener">TTOS § 25 lõige 1</a></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ALAEALISTELE -->
+        <div class="card checklist-section">
+          <div class="checklist-section-title">Alaealised töötajad (kui kohaldub)</div>
+
+          <div class="checklist-item" id="ci-s8">
+            <div class="check-row">
+              <input type="checkbox" id="s8" data-group="small">
+              <label class="check-label" for="s8">Alla 18-aastastele töötajatele on tagatud tervisekontroll vähemalt üks kord aastas</label>
+            </div>
+            <div class="check-details">
+              <p><strong>Mida see tähendab:</strong> Alaealisele töötajale tuleb korraldada tervisekontroll vähemalt üks kord aastas (TTOS § 13-1 lõige 8). Enne tööle asumist hinnatakse alaealise tööga seotud riske (TTOS § 13-4 lõige 2). NB! Esmane tervisekontroll tuleb üldjuhul korraldada nelja (4) kuu jooksul töötaja tööle asumisest (TTOS § 13-1 lõige 6); öötöötaja ning bioloogiliste ohutegurite, kantserogeenide, mutageenide, plii või asbestitolmuga kokkupuutuvad töötajad peavad tervisekontrolli läbima juba enne tööle (öötööle) või ohuteguriga kokkupuute algust (TTOS § 13-1 lõige 7).</p>
+              <div class="check-consequence">Alaealisele tervisekontrolli tagamata jätmine - trahv.</div>
+              <div class="check-law"><a href="https://www.riigiteataja.ee/akt/TTOS" target="_blank" rel="noopener">TTOS § 13<sup>1</sup> lõige 8</a></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="alert alert-info" style="margin-top: 24px;">
+          <strong>Mida see Teie jaoks tähendab:</strong> Väikeettevõttena on Teil suhteliselt kompaktne kohustuste loetelu, kuid kõik punktid on seaduslikult kohustuslikud. Alustage töötervishoiuteenuste korraldamisest - ilma selleta ei saa te ka riskianalüüsi professionaalselt teha.
+        </div>
+        <div style="display:flex; justify-content:flex-end; margin-top:16px;">
+          <button class="btn btn-primary btn-sm" onclick="downloadCompliancePDF('small')" aria-label="Laadi enesekontrolli kokkuvõte alla PDF-ina">
+            Laadi aruanne alla
+          </button>
+        </div>
+      </div>
+
+      <!-- ══════════════════════════════════════
+           TAB: 10–49 TÖÖTAJAT
+      ══════════════════════════════════════ -->
+      <div class="tab-panel" id="tab-medium" role="tabpanel">
+        <div class="progress-bar"><div class="progress-bar-fill" id="progress-medium" style="width:0%"></div></div>
+        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin-bottom:20px;">
+          <p class="progress-label" id="label-medium" style="margin:0;">0 / 11 täidetud</p>
+          <button class="btn btn-primary btn-sm" onclick="downloadCompliancePDF('medium')" aria-label="Laadi enesekontrolli kokkuvõte alla PDF-ina">
+            Laadi aruanne alla
+          </button>
+        </div>
+
+        <div class="alert alert-warning">
+          <strong>NB:</strong> Kõik 1–9 töötajaga ettevõtete kohustused kehtivad ka Teile. Siin on lisaks tulnud kohustused.
+        </div>
+
+        <div class="card checklist-section">
+          <div class="checklist-section-title">Riskianalüüs ja mõõtmised</div>
+
+          <div class="checklist-item" id="ci-m1">
+            <div class="check-row">
+              <input type="checkbox" id="m1" data-group="medium">
+              <label class="check-label" for="m1">Riskianalüüs on teostatud ja dokumenteeritud</label>
+            </div>
+            <div class="check-details">
+              <p>Samas nagu väikeettevõtetel, kuid suurema ettevõttena on soovitatav tellida riskianalüüs professionaalilt.</p>
+              <div class="check-consequence">Puudumine - trahv kuni €32 000.</div>
+              <div class="check-law"><a href="https://www.riigiteataja.ee/akt/TTOS" target="_blank" rel="noopener">TTOS § 13</a></div>
+            </div>
+          </div>
+
+          <div class="checklist-item" id="ci-m2">
+            <div class="check-row">
+              <input type="checkbox" id="m2" data-group="medium">
+              <label class="check-label" for="m2">Töökeskkonna mõõtmised on teostatud (müra, valgus, mikrokliima, keemilised ained jne)</label>
+            </div>
+            <div class="check-details">
+              <p><strong>Mida see tähendab:</strong> Kui riskianalüüs tuvastab võimalikke füüsikalisi ohte (kõrge müra, halb valgus, kuumus, keemilised ained), tuleb neid mõõtmistega kinnitada. Mõõtmisi teeb akrediteeritud labor.</p>
+              <p><strong>Paljudes kontorites</strong> piisab visuaalsest hinnangust. Tootmises, ehituses ja transpordis on mõõtmised tavaliselt kohustuslikud.</p>
+              <div class="check-consequence">Mõõtmiste puudumine seal, kus need on nõutud - trahv.</div>
+              <div class="check-law"><a href="https://www.riigiteataja.ee/akt/TTOS" target="_blank" rel="noopener">TTOS § 3 lõige 4</a> (VV mõõtmiskord)</div>
+            </div>
+          </div>
+
+          <div class="checklist-item" id="ci-m3">
+            <div class="check-row">
+              <input type="checkbox" id="m3" data-group="medium">
+              <label class="check-label" for="m3">Kõrge riskiga töötajad on läbinud tervisekontrolli</label>
+            </div>
+            <div class="check-details">
+              <p><strong>Mida see tähendab:</strong> Töötajad, kes puutuvad kokku tervistkahjustavate teguritega (müra, vibratsioon, keemilised ained, kuvariga töö jms) peavad regulaarselt tervisekontrollist läbi käima. Ajakava sõltub riskitegurist.</p>
+              <div class="check-consequence">Tervisekontrolli tagamata jätmine - trahv kuni €32 000.</div>
+              <div class="check-law"><a href="https://www.riigiteataja.ee/akt/TTOS" target="_blank" rel="noopener">TTOS § 13<sup>1</sup> lõige 4</a></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card checklist-section">
+          <div class="checklist-section-title">Töökeskkonnavolinik</div>
+
+          <div class="checklist-item" id="ci-m4">
+            <div class="check-row">
+              <input type="checkbox" id="m4" data-group="medium">
+              <label class="check-label" for="m4">Töötajad on valinud töökeskkonnavoliniku</label>
+            </div>
+            <div class="check-details">
+              <p><strong>Mida see tähendab:</strong> Töökeskkonnavolinik on töötajate esindaja, kelle ülesanne on jälgida, et tööandja täidaks töötervishoiu kohustusi. Volinik ei ole tööandja poolne - teda valivad töötajad ise.</p>
+              <p><strong>Seaduse nõue:</strong> Tööandja peab tegema valimise korraldamise võimalikuks ja tagama volinikule koolituse.</p>
+              <div class="check-consequence">Voliniku valimata jätmine - juriidilisele isikule rahatrahv kuni 32 000 eurot, füüsilisele isikule kuni 300 trahviühikut (TTOS § 27-1 - § 27-5 lõige 2).</div>
+              <div class="check-law"><a href="https://www.riigiteataja.ee/akt/TTOS" target="_blank" rel="noopener">TTOS § 17</a></div>
+            </div>
+          </div>
+
+          <div class="checklist-item" id="ci-m5">
+            <div class="check-row">
+              <input type="checkbox" id="m5" data-group="medium">
+              <label class="check-label" for="m5">Töökeskkonnavolinikule on tagatud töötervishoiu ja -ohutuse alane koolitus (tavaliselt vähemalt 4 tundi)</label>
+            </div>
+            <div class="check-details">
+              <p>Volinik peab saama koolituse töötervishoiu ja -ohutuse alal. Koolituse kulud katab tööandja.</p>
+              <div class="check-consequence">Koolitamata volinik - ettekirjutus.</div>
+              <div class="check-law"><a href="https://www.riigiteataja.ee/akt/TTOS" target="_blank" rel="noopener">TTOS § 17 lõige 5</a></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card checklist-section">
+          <div class="checklist-section-title">Töötervishoiuteenuste korraldamine ja tervisekontroll</div>
+
+          <div class="checklist-item" id="ci-m6">
+            <div class="check-row">
+              <input type="checkbox" id="m6" data-group="medium">
+              <label class="check-label" for="m6">Töötervishoiuteenused on korraldatud</label>
+            </div>
+            <div class="check-details">
+              <p>Kohustus on sama mis väikeettevõttel - töötervishoiuteenuste osutamine peab olema korraldatud. Suurema töötajaskonnaga on see veelgi kriitilisem, sest tervisekontrolli maht on suurem.</p>
+              <div class="check-consequence">Töötervishoiuteenuste korraldamata jätmine - juriidilisele isikule rahatrahv kuni 32 000 eurot (TTOS § 27-1 - § 27-5 lõige 2), füüsilisele isikule kuni 300 trahviühikut.</div>
+              <div class="check-law"><a href="https://www.riigiteataja.ee/akt/TTOS" target="_blank" rel="noopener">TTOS § 13 lõige 1 punkt 6² ja § 27-1 - § 27-5</a></div>
+            </div>
+          </div>
+
+          <div class="checklist-item" id="ci-m7">
+            <div class="check-row">
+              <input type="checkbox" id="m7" data-group="medium">
+              <label class="check-label" for="m7">Töötajate tervisekontrolli tulemustel põhinevad isikukaitsevahendite ja töökoha kohanduste otsused</label>
+            </div>
+            <div class="check-details">
+              <p>Töötervishoiuarsti soovitused (nt. ergonoomilised töövahendid, kuulmiskaitsmed) tuleb dokumenteerida ja ellu viia.</p>
+              <div class="check-consequence">Soovituste eiramist käsitletakse tööandja hooletusena.</div>
+              <div class="check-law"><a href="https://www.riigiteataja.ee/akt/TTOS" target="_blank" rel="noopener">TTOS § 13<sup>1</sup> lõige 13</a></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card checklist-section">
+          <div class="checklist-section-title">Dokumentatsioon</div>
+
+          <div class="checklist-item" id="ci-m8">
+            <div class="check-row">
+              <input type="checkbox" id="m8" data-group="medium">
+              <label class="check-label" for="m8">Töötajate teavitamise aktid on allkirjastatud ja arhiveeritud</label>
+            </div>
+            <div class="check-details">
+              <p>Iga kord, kui töötajaid teavitatakse tervise- ja ohutusriskidest, tuleb sellest koostada akt töötajate allkirjadega.</p>
+              <div class="check-consequence">Tõendus puudub - ei saa Tööinspektsioonile tõestada, et teavitamine toimus.</div>
+              <div class="check-law"><a href="https://www.riigiteataja.ee/akt/TTOS" target="_blank" rel="noopener">TTOS § 13<sup>3</sup> lõige 1</a></div>
+            </div>
+          </div>
+
+          <div class="checklist-item" id="ci-m9">
+            <div class="check-row">
+              <input type="checkbox" id="m9" data-group="medium">
+              <label class="check-label" for="m9">Tööõnnetuste register on peetud ja kättesaadav</label>
+            </div>
+            <div class="check-details">
+              <p>Kõik tööõnnetused, isegi väiksemad vigastused, peavad olema registreeritud. Registri vormi leiate Tööinspektsiooni veebilehelt.</p>
+              <div class="check-consequence">Puuduv register - trahv.</div>
+              <div class="check-law"><a href="https://www.riigiteataja.ee/akt/TTOS" target="_blank" rel="noopener">TTOS § 24</a></div>
+            </div>
+          </div>
+
+          <div class="checklist-item" id="ci-m10">
+            <div class="check-row">
+              <input type="checkbox" id="m10" data-group="medium">
+              <label class="check-label" for="m10">Esmaabivahendid on olemas, täidetud ja kättesaadavad kõigile töötajatele</label>
+            </div>
+            <div class="check-details">
+              <p>Suuremas ettevõttes peab esmaabivahendeid olema rohkem ja need peavad asuma mitmes kohas. Esmaabi andjaid peaks olema proportsionaalselt töötajate arvule.</p>
+              <div class="check-consequence">Puudulikud vahendid - ettekirjutus.</div>
+              <div class="check-law"><a href="https://www.riigiteataja.ee/akt/TTOS" target="_blank" rel="noopener">TTOS § 13<sup>2</sup></a></div>
+            </div>
+          </div>
+
+          <div class="checklist-item" id="ci-m11">
+            <div class="check-row">
+              <input type="checkbox" id="m11" data-group="medium">
+              <label class="check-label" for="m11">Rasedatele ja alaealistele on tagatud eritingimused</label>
+            </div>
+            <div class="check-details">
+              <p>Rasedatele ei tohi anda töid, mis ohustavad nende või loote tervist. Alaealised ei tohi töötada ohtlikes tingimustes. Mõlemale peab tegema tervisekontrolli.</p>
+              <div class="check-consequence">Erikaitse eiramine - trahv.</div>
+              <div class="check-law"><a href="https://www.riigiteataja.ee/akt/TLS" target="_blank" rel="noopener">Töölepinguseadus §§ 7, 43</a></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="alert alert-info" style="margin-top: 24px;">
+          <strong>Mida see Teie jaoks tähendab:</strong> Peamine lisanduv kohustus on töökeskkonnavolinik - see peab olema töötajate poolt valitud. Samuti muutuvad suuremaks dokumentatsiooni- ja mõõtmisnõuded. Soovitav on kasutada töötervishoiuteenuse osutajat, kes haldab kogu dokumentatsiooni Teie eest.
+        </div>
+        <div style="display:flex; justify-content:flex-end; margin-top:16px;">
+          <button class="btn btn-primary btn-sm" onclick="downloadCompliancePDF('medium')" aria-label="Laadi enesekontrolli kokkuvõte alla PDF-ina">
+            Laadi aruanne alla
+          </button>
+        </div>
+      </div>
+
+      <!-- ══════════════════════════════════════
+           TAB: 50+ TÖÖTAJAT
+      ══════════════════════════════════════ -->
+      <div class="tab-panel" id="tab-large" role="tabpanel">
+        <div class="progress-bar"><div class="progress-bar-fill" id="progress-large" style="width:0%"></div></div>
+        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin-bottom:20px;">
+          <p class="progress-label" id="label-large" style="margin:0;">0 / 8 täidetud</p>
+          <button class="btn btn-primary btn-sm" onclick="downloadCompliancePDF('large')" aria-label="Laadi enesekontrolli kokkuvõte alla PDF-ina">
+            Laadi aruanne alla
+          </button>
+        </div>
+
+        <div class="alert alert-warning">
+          <strong>NB:</strong> Kõik 10–49 töötajaga ettevõtete kohustused kehtivad ka Teile. Siin on suurema ettevõtte lisanõuded.
+        </div>
+
+        <div class="card checklist-section">
+          <div class="checklist-section-title">Töökeskkonnanõukogu</div>
+
+          <div class="checklist-item" id="ci-l1">
+            <div class="check-row">
+              <input type="checkbox" id="l1" data-group="large">
+              <label class="check-label" for="l1">Töökeskkonnanõukogu on moodustatud (50+ töötajaga ettevõttes kohustuslik)</label>
+            </div>
+            <div class="check-details">
+              <p><strong>Mida see tähendab:</strong> Töökeskkonnanõukogu on ühiskomisjon, kuhu kuuluvad nii tööandja esindajad kui töötajate esindajad (töökeskkonnavolinikud). Nõukogu koguneb vähemalt kord kvartalis.</p>
+              <p><strong>Erinev volinikust:</strong> Volinik (10+ töötajat) on töötajate esindaja. Nõukogu (50+ töötajat) on ühine kogu, kus mõlemad pooled osalevad.</p>
+              <div class="check-consequence">Nõukogu puudumine - juriidilisele isikule rahatrahv kuni 32 000 eurot, füüsilisele isikule kuni 300 trahviühikut (TTOS § 27-1 - § 27-5 lõige 2).</div>
+              <div class="check-law"><a href="https://www.riigiteataja.ee/akt/TTOS" target="_blank" rel="noopener">TTOS § 18</a></div>
+            </div>
+          </div>
+
+          <div class="checklist-item" id="ci-l2">
+            <div class="check-row">
+              <input type="checkbox" id="l2" data-group="large">
+              <label class="check-label" for="l2">Nõukogu koosolekud toimuvad vähemalt kord kvartalis ja protokollid on arhiveeritud</label>
+            </div>
+            <div class="check-details">
+              <p>Iga koosoleku kohta tuleb koostada protokoll, milles kajastuvad arutatad teemad ja tehtud otsused.</p>
+              <div class="check-consequence">Koosolekute pidamata jätmine - ettekirjutus.</div>
+              <div class="check-law"><a href="https://www.riigiteataja.ee/akt/TTOS" target="_blank" rel="noopener">TTOS § 18 lõige 3</a></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card checklist-section">
+          <div class="checklist-section-title">Töötervishoiu tegevuskava</div>
+
+          <div class="checklist-item" id="ci-l3">
+            <div class="check-row">
+              <input type="checkbox" id="l3" data-group="large">
+              <label class="check-label" for="l3">Kirjalik töötervishoiu ja -ohutuse tegevuskava on koostatud ja kinnitatud</label>
+            </div>
+            <div class="check-details">
+              <p><strong>Mida see tähendab:</strong> Suurematel ettevõtetel peab olema kirjalik plaan, mis kirjeldab, kuidas ettevõte kavatseb tuvastatud riske maandada, milliseid meetmeid võetakse ja kes vastutab millegi eest.</p>
+              <div class="check-consequence">Tegevuskava puudumine - riskide juhtimise nõrkus, võib kaasa tuua ettekirjutuse.</div>
+              <div class="check-law"><a href="https://www.riigiteataja.ee/akt/TTOS" target="_blank" rel="noopener">TTOS § 16</a></div>
+            </div>
+          </div>
+
+          <div class="checklist-item" id="ci-l4">
+            <div class="check-row">
+              <input type="checkbox" id="l4" data-group="large">
+              <label class="check-label" for="l4">Tegevuskava uuendatakse vähemalt kord aastas</label>
+            </div>
+            <div class="check-details">
+              <p>Tegevuskava ei ole staatiline dokument - see peab kajastama ettevõtte hetkeolukorda ja käimasolevaid meetmeid.</p>
+              <div class="check-consequence">Aegunud tegevuskava loetakse puuduvaks.</div>
+              <div class="check-law"><a href="https://www.riigiteataja.ee/akt/TTOS" target="_blank" rel="noopener">TTOS § 16</a></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card checklist-section">
+          <div class="checklist-section-title">‍Töötervishoiu spetsialist</div>
+
+          <div class="checklist-item" id="ci-l5">
+            <div class="check-row">
+              <input type="checkbox" id="l5" data-group="large">
+              <label class="check-label" for="l5">Töötervishoiuarsti regulaarsed külastused ja konsultatsioonid on korraldatud (vähemalt kord aastas)</label>
+            </div>
+            <div class="check-details">
+              <p>Suuremas ettevõttes peaks töötervishoiuarst regulaarselt töökohal käima, et hinnata töötingimusi kohapeal.</p>
+              <div class="check-consequence">Regulaarsete visiitide puudumine - lepingutingimuste rikkumine.</div>
+              <div class="check-law"><a href="https://www.riigiteataja.ee/akt/TTOS" target="_blank" rel="noopener">TTOS § 13</a></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card checklist-section">
+          <div class="checklist-section-title">Laiendatud aruandlus</div>
+
+          <div class="checklist-item" id="ci-l6">
+            <div class="check-row">
+              <input type="checkbox" id="l6" data-group="large">
+              <label class="check-label" for="l6">Aastaaruanne töötervishoiu olukorra kohta on koostatud</label>
+            </div>
+            <div class="check-details">
+              <p>Suuremad ettevõtted peavad koostama iga-aastase kokkuvõtte töötervishoiu olukorrast, mõõtmiste tulemustest, tervisekontrollidest ja võetud meetmetest.</p>
+              <div class="check-consequence">Aruande puudumine - ettekirjutus.</div>
+              <div class="check-law"><a href="https://www.riigiteataja.ee/akt/TTOS" target="_blank" rel="noopener">TTOS § 13</a></div>
+            </div>
+          </div>
+
+          <div class="checklist-item" id="ci-l7">
+            <div class="check-row">
+              <input type="checkbox" id="l7" data-group="large">
+              <label class="check-label" for="l7">Kõik töötajate tervisekontrolli andmed on arhiveeritud ja kaitstud (GDPR nõuded täidetud)</label>
+            </div>
+            <div class="check-details">
+              <p>Tervisekontrolli andmed on eriliigilised isikuandmed. Nende säilitamine, ligipääs ja kustutamine peavad vastama GDPR ja Isikuandmete kaitse seaduse nõuetele.</p>
+              <div class="check-consequence">Isikuandmete kaitse rikkumine - trahv Andmekaitse Inspektsioonilt kuni miljoneid eurosid.</div>
+              <div class="check-law"><a href="https://www.riigiteataja.ee/akt/IKS" target="_blank" rel="noopener">Isikuandmete kaitse seadus</a></div>
+            </div>
+          </div>
+
+          <div class="checklist-item" id="ci-l8">
+            <div class="check-row">
+              <input type="checkbox" id="l8" data-group="large">
+              <label class="check-label" for="l8">Kutsehaiguse kahtluse korral on teavitamine ja uurimine läbi viidud</label>
+            </div>
+            <div class="check-details">
+              <p>Kui töötervishoiuarst kahtlustab kutsehaigust, algab kohustuslik uurimisprotsess. Tööandja on kohustatud kaasa lööma ja andma infot tervisekahjustava teguri kohta.</p>
+              <div class="check-consequence">Koostöö keeldumine - trahv.</div>
+              <div class="check-law"><a href="https://www.riigiteataja.ee/akt/TTOS" target="_blank" rel="noopener">TTOS § 27</a></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="alert alert-info" style="margin-top: 24px;">
+          <strong>Mida see Teie jaoks tähendab:</strong> 50+ töötajaga ettevõte vajab sisuliselt täisväärtuslikku töötervishoiu haldussüsteemi. Paljud selles kategoorias olevad ettevõtted kasutavad välise töötervishoiu teenuse osutaja täisteenust, et tagada dokumentatsiooni ja protsesside nõuetekohasus.
+        </div>
+        <div style="display:flex; justify-content:flex-end; margin-top:16px;">
+          <button class="btn btn-primary btn-sm" onclick="downloadCompliancePDF('large')" aria-label="Laadi enesekontrolli kokkuvõte alla PDF-ina">
+            Laadi aruanne alla
+          </button>
+        </div>
+      </div>
+
+
+    </div>
+  </section>
+
+</main>
+
+<section class="cta-banner">
+  <div class="cta-banner-inner">
+    <p>Vajate professionaalset abi töötervishoiu korraldamisega? Meie partner Valvekliinik pakub täisteenust.</p>
+    <p style="margin-top: 10px; font-size: 0.78rem; color: rgba(242,245,245,0.5);">Vastame esimesel võimalusel. Ei kohusta millekski.</p>
+    <a href="pakkumine.html" class="btn-gold">Küsin pakkumist</a>
+  </div>
+</section>
+
+<!-- Kasulikud artiklid -->
+<section style="max-width:800px;margin:var(--space-8) auto;padding:0 var(--space-4);">
+  <h2 style="font-size:var(--text-lg);margin-bottom:var(--space-3);">Kasulikud artiklid</h2>
+  <div style="display:flex;flex-wrap:wrap;gap:var(--space-3);">
+    <a href="artiklid/uus-ettevote-tootervishoid.html" class="seotud-link" style="flex:1;min-width:200px;padding:var(--space-3);border:1px solid var(--color-border);border-radius:var(--radius-md);text-decoration:none;color:var(--color-text);">
+      <strong>Uue ettevõtte kohustused</strong><br>
+      <span style="font-size:var(--text-sm);color:var(--color-text-muted);">Mida peab tegema esimesest päevast alates</span>
+    </a>
+    <a href="artiklid/tootervishoid-hind.html" class="seotud-link" style="flex:1;min-width:200px;padding:var(--space-3);border:1px solid var(--color-border);border-radius:var(--radius-md);text-decoration:none;color:var(--color-text);">
+      <strong>Töötervishoiu teenuse hind</strong><br>
+      <span style="font-size:var(--text-sm);color:var(--color-text-muted);">Hinnavahemikud ja kulude võrdlus</span>
+    </a>
+    <a href="artiklid/riskianaluus-juhend.html" class="seotud-link" style="flex:1;min-width:200px;padding:var(--space-3);border:1px solid var(--color-border);border-radius:var(--radius-md);text-decoration:none;color:var(--color-text);">
+      <strong>Riskianalüüsi juhend</strong><br>
+      <span style="font-size:var(--text-sm);color:var(--color-text-muted);">Kuidas teha nõuetekohane riskianalüüs</span>
+    </a>
+    <a href="artiklid/tootervishoid-dokumentatsioon.html" class="seotud-link" style="flex:1;min-width:200px;padding:var(--space-3);border:1px solid var(--color-border);border-radius:var(--radius-md);text-decoration:none;color:var(--color-text);">
+      <strong>Nõutav dokumentatsioon</strong><br>
+      <span style="font-size:var(--text-sm);color:var(--color-text-muted);">Mida Tööinspektsioon kontrollimisel nõuab</span>
+    </a>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════
+     FOOTER
+═══════════════════════════════ -->
+<footer class="foot" role="contentinfo">
+  <div class="foot-inner">
+    <div>
+      <a href="index.html" class="foot-brand">Valvekliinik</a>
+      <p class="foot-desc">Eesti töötervishoiu portaal. Tasuta tööriistad, juhised ja kalkulaatorid TTOS-nõuete täitmiseks.</p>
+    </div>
+    <div class="foot-col">
+      <h4>Tööriistad</h4>
+      <a href="kontrollnimekiri.html">Kontrollnimekiri</a>
+      <a href="kalkulaator.html">Kalkulaator</a>
+      <a href="enesekontroll.html">Enesekontroll</a>
+      <a href="tervisetoetus.html">Tervisetoetus</a>
+      <a href="dokumendid.html">Dokumendid</a>
+    </div>
+    <div class="foot-col">
+      <h4>Sisu</h4>
+      <a href="artiklid/index.html">Artiklid</a>
+      <a href="korduma.html">KKK</a>
+      <a href="muudatused.html">Muudatused</a>
+      <a href="meist.html">Meist</a>
+    </div>
+    <div class="foot-col">
+      <h4>Kontakt</h4>
+      <a href="mailto:tootervishoid@valvekliinik.ee">tootervishoid@valvekliinik.ee</a>
+      <a href="tel:+37259110909">+372 5 911 0909</a>
+      <a href="pakkumine.html">Küsi pakkumist</a>
+      <a href="avatud-uks.html">Küsige meilt</a>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <span style="text-transform:none">Valvekliinik OÜ · Sepapaja 12/1, 11415 Tallinn · tootervishoid@valvekliinik.ee · +372 52 99939 · © 2026</span>
+    <a href="privaatsus.html">Privaatsus</a>
+  </div>
+</footer>
+
+<script>
+  // Mobile nav toggle
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  if (navToggle && mainNav) {
+    navToggle.addEventListener('click', function() {
+      var isOpen = mainNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+  }
+
+  // Scroll shadow on sticky nav
+  var siteHeader = document.querySelector('.site-header');
+  if (siteHeader) {
+    window.addEventListener('scroll', function () {
+      siteHeader.classList.toggle('scrolled', window.scrollY > 8);
+    }, { passive: true });
+  }
+</script>
+
+<script>
+// ─── TABS ───────────────────────────────────────────────
+document.querySelectorAll('.tab-btn').forEach(btn => {
+  btn.addEventListener('click', function() {
+    const tab = this.dataset.tab;
+    document.querySelectorAll('.tab-btn').forEach(b => { b.classList.remove('active'); b.setAttribute('aria-selected','false'); });
+    document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+    this.classList.add('active');
+    this.setAttribute('aria-selected','true');
+    document.getElementById('tab-' + tab).classList.add('active');
+  });
+});
+
+// ─── CHECKLIST PERSISTENCE ──────────────────────────────
+const GROUPS = {
+  small:  { count: 8,  ids: ['s1','s2','s3','s4','s5','s6','s7','s8'] },
+  medium: { count: 11, ids: ['m1','m2','m3','m4','m5','m6','m7','m8','m9','m10','m11'] },
+  large:  { count: 8,  ids: ['l1','l2','l3','l4','l5','l6','l7','l8'] }
+};
+
+function updateProgress(group) {
+  const g = GROUPS[group];
+  const done = g.ids.filter(id => {
+    const el = document.getElementById(id);
+    return el && el.checked;
+  }).length;
+  const pct = Math.round((done / g.count) * 100);
+  const fill = document.getElementById('progress-' + group);
+  const label = document.getElementById('label-' + group);
+  if (fill) fill.style.width = pct + '%';
+  if (label) label.textContent = done + ' / ' + g.count + ' täidetud';
+}
+
+function loadState() {
+  Object.keys(GROUPS).forEach(group => {
+    GROUPS[group].ids.forEach(id => {
+      const saved = localStorage.getItem('tth_check_' + id);
+      const el = document.getElementById(id);
+      const item = document.getElementById('ci-' + id);
+      if (el && saved === 'true') {
+        el.checked = true;
+        if (item) item.classList.add('done');
+      }
+    });
+    updateProgress(group);
+  });
+}
+
+document.querySelectorAll('input[type="checkbox"]').forEach(cb => {
+  cb.addEventListener('change', function() {
+    localStorage.setItem('tth_check_' + this.id, this.checked);
+    const group = this.dataset.group;
+    const item = document.getElementById('ci-' + this.id);
+    if (item) item.classList.toggle('done', this.checked);
+    updateProgress(group);
+  });
+});
+
+loadState();
+
+// ─── PDF COMPLIANCE REPORT ───────────────────────────────
+const CHECKLIST_DATA = {
+  small: {
+    label: '1–9 töötajat',
+    items: [
+      { id: 's1', text: 'Töökoha riskianalüüs on teostatud ja dokumenteeritud', law: 'TTOS § 13 lg 1' },
+      { id: 's2', text: 'Riskianalüüs üle vaadatud pärast iga olulist muutust', law: 'TTOS § 13 lg 1 p 2' },
+      { id: 's3', text: 'Töötervishoiuteenused on korraldatud', law: 'TTOS § 13 lg 1 p 6²' },
+      { id: 's4', text: 'Töötajad teavitatud tervise- ja ohutusriskidest (allkirjad)', law: 'TTOS § 13<sup>3</sup>' },
+      { id: 's5', text: 'Esmaabivahendid olemas ja koolitatud esmaabiandjat', law: 'TTOS § 13<sup>2</sup>' },
+      { id: 's6', text: 'Tööõnnetuste ja ohtlike olukordade register on olemas', law: 'TTOS § 24 lg 1' },
+      { id: 's7', text: 'Tõsisest tööõnnetusest teatatud TI-le 24 tunni jooksul', law: 'TTOS § 25 lg 1' },
+      { id: 's8', text: 'Alla 18-aastastele tagatud tervisekontroll vähemalt üks kord aastas', law: 'TTOS § 13<sup>1</sup> lg 8' }
+    ]
+  },
+  medium: {
+    label: '10–49 töötajat',
+    items: [
+      { id: 'm1', text: 'Riskianalüüs teostatud ja dokumenteeritud', law: 'TTOS § 13' },
+      { id: 'm2', text: 'Töökeskkonna mõõtmised teostatud (müra, valgus jne)', law: 'TTOS § 3 lg 4' },
+      { id: 'm3', text: 'Kõrge riskiga töötajad läbinud tervisekontrolli', law: 'TTOS § 13<sup>1</sup> lg 4' },
+      { id: 'm4', text: 'Töötajad on valinud töökeskkonnavoliniku', law: 'TTOS § 17' },
+      { id: 'm5', text: 'Töökeskkonnavolinikule tagatud koolitus', law: 'TTOS § 17 lg 5' },
+      { id: 'm6', text: 'Töötervishoiuteenused on korraldatud', law: 'TTOS § 13 lg 1 p 6²' },
+      { id: 'm7', text: 'Tervisekontrolli tulemustel põhinevad otsused ellu viidud', law: 'TTOS § 13<sup>1</sup> lg 13' },
+      { id: 'm8', text: 'Töötajate teavitamise aktid allkirjastatud ja arhiveeritud', law: 'TTOS § 13<sup>3</sup>' },
+      { id: 'm9', text: 'Tööõnnetuste register peetud ja kättesaadav', law: 'TTOS § 24' },
+      { id: 'm10', text: 'Esmaabivahendid olemas, täidetud, kättesaadavad', law: 'TTOS § 13<sup>2</sup>' },
+      { id: 'm11', text: 'Rasedatele ja alaealistele tagatud eritingimused', law: 'TLS §§ 7, 43' }
+    ]
+  },
+  large: {
+    label: '50+ töötajat',
+    items: [
+      { id: 'l1', text: 'Töökeskkonnanõukogu on moodustatud', law: 'TTOS § 18' },
+      { id: 'l2', text: 'Nõukogu koosolekud vähemalt kord kvartalis, protokollid arhiveeritud', law: 'TTOS § 18 lg 3' },
+      { id: 'l3', text: 'Kirjalik töötervishoiu ja -ohutuse tegevuskava koostatud', law: 'TTOS § 16' },
+      { id: 'l4', text: 'Tegevuskava uuendatakse vähemalt kord aastas', law: 'TTOS § 16' },
+      { id: 'l5', text: 'Töötervishoiuarsti regulaarsed külastused korraldatud', law: 'TTOS § 13' },
+      { id: 'l6', text: 'Aastaaruanne töötervishoiu olukorra kohta koostatud', law: 'TTOS § 13' },
+      { id: 'l7', text: 'Tervisekontrolli andmed arhiveeritud ja GDPR-nõuetele vastavad', law: 'Isikuandmete kaitse seadus' },
+      { id: 'l8', text: 'Kutsehaiguse kahtluse korral teavitamine ja uurimine läbi viidud', law: 'TTOS § 27' }
+    ]
+  }
+};
+
+function downloadCompliancePDF(group) {
+  if (typeof window.jspdf === 'undefined' && typeof jsPDF === 'undefined') {
+    alert('PDF-i genereerimine pole saadaval. Kasutage brauseri printimisvõimalust (Ctrl+P).');
+    return;
+  }
+
+  const { jsPDF } = window.jspdf || window;
+  const doc = new jsPDF({ orientation: 'portrait', unit: 'mm', format: 'a4' });
+
+  const data = CHECKLIST_DATA[group];
+  const items = data.items;
+  const done = items.filter(i => {
+    const el = document.getElementById(i.id);
+    return el && el.checked;
+  });
+  const missing = items.filter(i => {
+    const el = document.getElementById(i.id);
+    return !el || !el.checked;
+  });
+
+  const total = items.length;
+  const doneCount = done.length;
+  const pct = Math.round((doneCount / total) * 100);
+  const dateStr = new Date().toLocaleDateString('et-EE', { year: 'numeric', month: 'long', day: 'numeric' });
+
+  // Determine status color
+  let statusColor, statusLabel;
+  if (pct >= 88)      { statusColor = [39,174,96];   statusLabel = 'HEAS SEISUS'; }
+  else if (pct >= 55) { statusColor = [230,126,34];  statusLabel = 'TÄHELEPANU VAJALIK'; }
+  else                { statusColor = [192,57,43];   statusLabel = 'KRIITILISED PUUDUSED'; }
+
+  const teal = [26,44,46];
+  const grey = [90,113,115];
+  const lightGrey = [228,233,233];
+
+  // ── HEADER BAR ──
+  doc.setFillColor(...teal);
+  doc.rect(0, 0, 210, 30, 'F');
+
+  doc.setTextColor(255,255,255);
+  doc.setFontSize(17);
+  doc.setFont('helvetica','bold');
+  doc.text('Töötervishoiu enesekontrolli kokkuvõte', 14, 12);
+  doc.setFontSize(10);
+  doc.setFont('helvetica','normal');
+  doc.text('tt24.ee', 14, 21);
+  doc.text(dateStr, 196, 21, { align: 'right' });
+
+  // ── STATUS BLOCK ──
+  doc.setFillColor(...statusColor);
+  doc.rect(0, 30, 210, 22, 'F');
+  doc.setTextColor(255,255,255);
+  doc.setFontSize(13);
+  doc.setFont('helvetica','bold');
+  doc.text(`${statusLabel}  -  ${doneCount}/${total} kohustust täidetud (${pct}%)`, 14, 44);
+
+  // ── SUBTITLE ──
+  doc.setTextColor(...teal);
+  doc.setFontSize(12);
+  doc.setFont('helvetica','bold');
+  doc.text(`Ettevõtte suurus: ${data.label}`, 14, 62);
+
+  // ── SUMMARY ROW ──
+  doc.setFontSize(9);
+  doc.setFont('helvetica','normal');
+  doc.setTextColor(...grey);
+  doc.text(`Täidetud: ${doneCount}   Puudu: ${missing.length}   Kokku kontrollpunkti: ${total}`, 14, 70);
+  doc.setDrawColor(...lightGrey);
+  doc.line(14, 74, 196, 74);
+
+  let y = 82;
+
+  // ── DONE ITEMS ──
+  if (done.length > 0) {
+    doc.setFontSize(10);
+    doc.setFont('helvetica','bold');
+    doc.setTextColor(...grey);
+    doc.text('TÄIDETUD KOHUSTUSED', 14, y);
+    y += 8;
+
+    done.forEach(item => {
+      if (y > 265) { doc.addPage(); y = 20; }
+      doc.setFillColor(39,174,96);
+      doc.circle(17, y - 1.5, 2, 'F');
+      doc.setTextColor(26,44,46);
+      doc.setFont('helvetica','normal');
+      doc.setFontSize(9.5);
+      const lines = doc.splitTextToSize(item.text, 158);
+      doc.text(lines, 22, y);
+      doc.setTextColor(...grey);
+      doc.setFontSize(7.5);
+      doc.text(item.law, 196, y, { align: 'right' });
+      y += lines.length * 5 + 3;
+    });
+    y += 4;
+    doc.setDrawColor(...lightGrey);
+    doc.line(14, y, 196, y);
+    y += 8;
+  }
+
+  // ── MISSING ITEMS ──
+  if (missing.length > 0) {
+    doc.setFontSize(10);
+    doc.setFont('helvetica','bold');
+    doc.setTextColor(...grey);
+    doc.text('PUUDUVAD / TÄITMATA KOHUSTUSED', 14, y);
+    y += 8;
+
+    missing.forEach(item => {
+      if (y > 265) { doc.addPage(); y = 20; }
+      doc.setFillColor(192,57,43);
+      doc.circle(17, y - 1.5, 2, 'F');
+      doc.setTextColor(26,44,46);
+      doc.setFont('helvetica','bold');
+      doc.setFontSize(9.5);
+      const lines = doc.splitTextToSize(item.text, 158);
+      doc.text(lines, 22, y);
+      doc.setTextColor(...grey);
+      doc.setFontSize(7.5);
+      doc.setFont('helvetica','normal');
+      doc.text(item.law, 196, y, { align: 'right' });
+      y += lines.length * 5 + 3;
+    });
+    y += 4;
+  }
+
+  // ── RECOMMENDATION BOX ──
+  if (missing.length > 0) {
+    if (y > 240) { doc.addPage(); y = 20; }
+    y += 4;
+    doc.setDrawColor(...lightGrey);
+    doc.line(14, y, 196, y);
+    y += 8;
+
+    doc.setTextColor(26,44,46);
+    doc.setFont('helvetica','bold');
+    doc.setFontSize(10);
+    doc.text('Järeldused ja soovitused:', 14, y);
+    y += 8;
+
+    doc.setFont('helvetica','normal');
+    doc.setFontSize(9);
+    const introText = 'Teil on ' + missing.length + ' täitmata kohustust. Allpool on konkreetsed sammud nende lahendamiseks.';
+    const introLines = doc.splitTextToSize(introText, 182);
+    doc.text(introLines, 14, y);
+    y += introLines.length * 5 + 5;
+
+    missing.forEach(function(item) {
+      if (y > 265) { doc.addPage(); y = 20; }
+      const txt = item.text.toLowerCase();
+      let guidance = '';
+      if (txt.includes('riskianalüüs') || txt.includes('riskianaluus')) {
+        guidance = 'Riskianalüüs on aluseks kõigile teistele töötervishoiu kohustustele. Alustage töökeskkonna ohutegurite kaardistamisest. Juhend: tt24.ee/vormid/riskianaluus.html';
+      } else if (txt.includes('tervisekontroll') || txt.includes('töötervishoiuteenused on korraldatud') || txt.includes('töötervishoiu teenuse osutaja') || txt.includes('töötervishoiuteenuse osutaja')) {
+        guidance = 'Töötervishoiuteenuste korraldamine on seadusest tulenev kohustus. Praktikas tähendab see kokkulepet teenuse osutajaga. Teenuse maksumus sõltub töötajate arvust ja sektorist. Kalkulaator: tt24.ee/kalkulaator.html';
+      } else if (txt.includes('esmaabi')) {
+        guidance = 'Esmaabi korraldamine on kohustuslik kõigile tööandjatele. Vajalik on koolitatud esmabiandja ja varustus. Dokument: tt24.ee/vormid/esmaabi.html';
+      } else if (txt.includes('teavitam') || txt.includes('teavitatud')) {
+        guidance = 'Töötaja teavitamine töökoha ohtudest peab olema dokumenteeritud allkirjaga. Dokument: tt24.ee/vormid/teavitamine.html';
+      } else if (txt.includes('õnnetus') || txt.includes('registreerim')) {
+        guidance = 'Tööõnnetuste registreerimine on kohustuslik. Iga juhtum tuleb uurida ja dokumenteerida. Dokument: tt24.ee/vormid/tooonnetus.html';
+      } else {
+        guidance = 'Lisainfo selle kohustuse kohta: tt24.ee/korduma.html';
+      }
+      doc.setFillColor(230,126,34);
+      doc.circle(17, y - 1.5, 1.5, 'F');
+      doc.setFont('helvetica','bold');
+      doc.setFontSize(8.5);
+      doc.setTextColor(26,44,46);
+      const itemLines = doc.splitTextToSize(item.text, 158);
+      doc.text(itemLines, 22, y);
+      y += itemLines.length * 4.5 + 1;
+      if (y > 265) { doc.addPage(); y = 20; }
+      doc.setFont('helvetica','normal');
+      doc.setFontSize(8);
+      doc.setTextColor(90,113,115);
+      const guidanceLines = doc.splitTextToSize(guidance, 158);
+      doc.text(guidanceLines, 22, y);
+      y += guidanceLines.length * 4.5 + 5;
+    });
+
+    if (y > 265) { doc.addPage(); y = 20; }
+    doc.setFont('helvetica','italic');
+    doc.setFontSize(8.5);
+    doc.setTextColor(26,44,46);
+    doc.text('Küsimuste korral võtke ühendust: tootervishoid@valvekliinik.ee või +372 5 911 0909', 14, y);
+    y += 8;
+  }
+
+  // ── FOOTER ──
+  const footerY = 282;
+  doc.setFillColor(245,248,248);
+  doc.rect(0, footerY - 6, 210, 15, 'F');
+  doc.setTextColor(...grey);
+  doc.setFontSize(7.5);
+  doc.setFont('helvetica','normal');
+  doc.text('See aruanne on eneseanalüüsi vahend ja ei asenda ametlikku auditit ega Tööinspektsiooni järelevalvet.', 14, footerY);
+  doc.setTextColor(...teal);
+  doc.setFont('helvetica','bold');
+  doc.text('valvekliinik.ee', 196, footerY, { align: 'right' });
+
+  const filename = `Tootervishoiu-kokkuvote-${data.label.replace(/\s+/g,'-')}-${new Date().toISOString().slice(0,10)}.pdf`;
+  doc.save(filename);
+}
+</script>
+<script>
+(function(){var m={};document.addEventListener('click',function(e){var k=e.target.tagName+'#'+e.target.id+'.'+e.target.className;var n=Date.now();if(!m[k])m[k]={c:0,t:0};if(n-m[k].t<1500){m[k].c++;if(m[k].c>=3)console.warn('Rage click:',k,e.target)}else{m[k].c=1}m[k].t=n});
+})();
+</script>
+<script>
+  var dd=document.getElementById("toolsDropdown");
+  if(dd){var btn=dd.querySelector(".nav-dropdown-toggle");
+  btn.addEventListener("click",function(e){e.stopPropagation();dd.classList.toggle("open");btn.setAttribute("aria-expanded",dd.classList.contains("open"))});
+  document.addEventListener("click",function(e){if(!dd.contains(e.target)){dd.classList.remove("open");btn.setAttribute("aria-expanded","false")}})}
+  </script>
+<!-- Cookie banner -->
+<div id="tt24-cookie-banner" style="display:none;position:fixed;bottom:0;left:0;right:0;background:#0A0A0A;color:#D4D4D4;padding:14px 20px;z-index:9999;font-family:var(--sans);font-size:14px;line-height:1.5;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;border-top:1px solid #2A2A2A;">
+  <p style="margin:0;flex:1 1 260px;">See veebileht kasutab küpsiseid veebiliikluse analüüsimiseks. <a href="privaatsus.html" style="color:#5B9FE0;text-decoration:underline;">Privaatsuspoliitika</a></p>
+  <div style="display:flex;gap:10px;flex-shrink:0;">
+    <button id="tt24-consent-decline" style="background:transparent;border:1px solid #4A4A4A;color:#D4D4D4;padding:7px 16px;cursor:pointer;font-size:13px;font-family:var(--sans);">Keeldun</button>
+    <button id="tt24-consent-accept" style="background:#0066CC;border:none;color:#fff;padding:7px 18px;cursor:pointer;font-size:13px;font-weight:600;font-family:var(--sans);">N&#245;ustun</button>
+  </div>
+</div>
+<script>
+(function(){
+  var consent = localStorage.getItem('vk_cookie_consent');
+  if (!consent) {
+    var banner = document.getElementById('tt24-cookie-banner');
+    if (banner) banner.style.display = 'flex';
+    document.getElementById('tt24-consent-accept').addEventListener('click', function(){
+      localStorage.setItem('vk_cookie_consent','accepted');
+      banner.style.display='none';
+      if (typeof tt24LoadGA4 === 'function') tt24LoadGA4();
+    });
+    document.getElementById('tt24-consent-decline').addEventListener('click', function(){
+      localStorage.setItem('vk_cookie_consent','declined');
+      banner.style.display='none';
+    });
+  }
+})();
+</script>
+
+  <script>(function(){var t=document.querySelector(".nav-toggle"),b=document.querySelector(".topbar");if(t&&b){t.addEventListener("click",function(){var o=b.classList.toggle("nav-open");t.setAttribute("aria-expanded",o?"true":"false");});}})();</script>
+<script>
+/* active-nav: underline the current page's menu item */
+(function(){
+  var cur=location.pathname;if(cur.charAt(cur.length-1)==="/")cur+="index.html";
+  var art=/\/artiklid\//.test(cur);
+  document.querySelectorAll(".nav a").forEach(function(a){
+    if(a.classList.contains("nav-cta"))return;
+    var ap=a.pathname||"";if(ap.charAt(ap.length-1)==="/")ap+="index.html";
+    if(ap===cur||(art&&/\/artiklid\/index\.html$/.test(ap))){
+      a.setAttribute("aria-current","page");
+      a.style.textDecoration="underline";a.style.textDecorationColor="var(--accent,#0066CC)";
+      a.style.textDecorationThickness="2px";a.style.textUnderlineOffset="6px";
+    }
+  });
+})();
+</script>
+</body>
+</html>
